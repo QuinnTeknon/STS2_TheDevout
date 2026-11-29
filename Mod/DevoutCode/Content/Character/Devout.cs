@@ -15,7 +15,6 @@ namespace Devout.DevoutCode.Content.Character;
 public class Devout : PlaceholderCharacterModel {
     public const string CharacterId = "Devout";
 
-
     public static readonly Color Color = new("EEEE00");
     public override Color MapDrawingColor => Color;
     public override Color DialogueColor => Color;

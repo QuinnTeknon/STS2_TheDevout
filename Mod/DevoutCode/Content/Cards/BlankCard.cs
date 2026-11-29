@@ -46,16 +46,15 @@ public abstract class BlankCard : CustomCardModel {
     protected override async Task OnPlay(PlayerChoiceContext context, CardPlay play) {
         if (TargetType.In(TargetType.AnyEnemy, TargetType.AnyAlly, TargetType.Osty))
             ArgumentNullException.ThrowIfNull(play.Target);
-        await Task.Run(async() => {
-            MainFile.Logger.Info($"TRYING TO PLAY '{GetType().ToString().Split(".").Last()}' FROM '{Pile}'...");
-            await Play(context, play);
-        });
-        base.OnPlay(context, play);
+        MainFile.Logger.Info($"TRYING TO PLAY '{GetType().ToString().Split(".").Last()}' FROM '{Pile}'...");
+        await Play(context, play);
+        //base.OnPlay(context, play);
     }
+    
+    public virtual Task AfterCardEnchanted(PlayerChoiceContext context, CardModel card) => Task.CompletedTask;
     
     protected bool CheckResource(string name, SpireResource res, Player chara) => res.getName() == name && chara == Owner;
     public virtual Task AfterResourceModified(SpireResource res, int amount, Player spender, object? info = null) => Task.CompletedTask;
     public virtual Task AfterResourceSpent(SpireResource res, int amount, Player spender, object? info = null) => Task.CompletedTask;
     public virtual Task AfterResourceGained(SpireResource res, int amount, Player gainer, object? info = null) => Task.CompletedTask;
-    public virtual Task AfterCardEnchanted(PlayerChoiceContext context, CardModel card) => Task.CompletedTask;
 }

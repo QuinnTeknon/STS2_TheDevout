@@ -19,12 +19,12 @@ public class SpireResource : CustomResource {
     private Player player;
     
     public string getName() => name;
-
+    
     public SpireResource() : base("resource") {}
     public SpireResource(string title, (Vector2, int, int) transform) : base(title) {
         name = title;
     }
-
+    
     public async Task Set(Decimal amount, object? info = null) {
         if (CombatManager.Instance.IsEnding || player?.PlayerCombatState == null)
             return;
@@ -48,7 +48,7 @@ public class SpireResource : CustomResource {
         await updateCardVisuals(player);
         await AfterLost(player.Creature.CombatState, (int) amount, player, info);
     }
-
+    
     private Task AfterModified(ICombatState state, int amount, Player modifier, object? info = null) {
         foreach (AbstractModel model in state.IterateHookListeners()) {
             if (model is DevoutCard or DevoutPower or DevoutRelic) {
@@ -95,7 +95,7 @@ public class SpireResource : CustomResource {
         }
         return Task.CompletedTask;
     }
-
+    
     public async Task updateCardVisuals(Player player) {
         MainFile.Logger.Info($"Updating cards [{String.Join(", ", player.PlayerCombatState.Hand.Cards)}] in hand.");
         foreach (CardModel card in player.PlayerCombatState.Hand.Cards) {
@@ -108,7 +108,7 @@ public class SpireResource : CustomResource {
             });
         }
     }
-
+    
     public void SetPlayer(Creature creature) {
         player = creature.Player ?? null;
     }

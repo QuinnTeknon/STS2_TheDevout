@@ -33,9 +33,10 @@ public abstract class DevoutPower : CustomPowerModel
     /// </summary>
     public abstract override PowerStackType StackType { get; }
     
+    public virtual Task AfterCardEnchanted(PlayerChoiceContext context, CardModel card) => Task.CompletedTask;
+    
     protected bool CheckResource(string name, SpireResource res, Player chara) => res.getName() == name && chara == Owner.Player;
     public virtual Task AfterResourceModified(SpireResource res, int amount, Player spender, object? info = null) => Task.CompletedTask;
     public virtual Task AfterResourceSpent(SpireResource res, int amount, Player spender, object? info = null) => Task.CompletedTask;
     public virtual Task AfterResourceGained(SpireResource res, int amount, Player gainer, object? info = null) => Task.CompletedTask;
-    public virtual Task AfterCardEnchanted(PlayerChoiceContext context, CardModel card) => Task.CompletedTask;
 }
