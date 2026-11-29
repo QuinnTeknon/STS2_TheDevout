@@ -1,3 +1,9 @@
 {
-  
+  "DEVOUT-FLAGELLANT_POWER.description": "On [gold]The Devout[/gold]'s turn, losing HP grants [gold]Penance[/gold], and gaining HP grants [gold]Piety[/gold].",
+  "DEVOUT-FLAGELLANT_POWER.smartDescription": "On [gold]{OwnerName}[/gold]'s turn, losing HP grants [gold]Penance[/gold], and gaining HP grants [gold]Piety[/gold].",
+  "DEVOUT-FLAGELLANT_POWER.title": "Flagellant",
+
+  "DEVOUT-LIFESTEAL_POWER.description": "Heal from another's pain, without increasing your [gold]Piety[/gold].",
+  "DEVOUT-LIFESTEAL_POWER.smartDescription": "Heal from another's pain, without increasing your [gold]Piety[/gold].",
+  "DEVOUT-LIFESTEAL_POWER.title": "Lifesteal"
 }

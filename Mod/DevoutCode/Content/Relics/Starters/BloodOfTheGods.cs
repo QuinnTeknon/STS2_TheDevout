@@ -1,3 +1,4 @@
+using Devout.DevoutCode.Content.Powers.Flagellance;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -15,6 +16,8 @@ public class BloodOfTheGods : DevoutRelic {
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [..base.ExtraHoverTips, HoverTipFactory.FromPower<RegenPower>()];
     
     public override async Task BeforeCombatStart() {
+        Flash();
+        await PowerCmd.Apply<FlagellantPower>(new ThrowingPlayerChoiceContext(), Owner.Creature, 1M, Owner.Creature, null);
         await PowerCmd.Apply<RegenPower>(new ThrowingPlayerChoiceContext(), Owner.Creature, DynamicVars["RegenPower"].BaseValue, Owner.Creature, null);
     }
 

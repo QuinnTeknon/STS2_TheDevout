@@ -11,13 +11,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b10718ac-31a6-47fe-8843-2b0fa7077969" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Flagellance/FlagellantPower.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Flagellance/LifestealPower.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Devout/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Devout/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/BlankCard.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/BlankCard.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/PrayDevout.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/PrayDevout.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Character/Devout.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Character/Devout.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Powers/DevoutPower.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/DevoutPower.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Relics/DevoutRelic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Relics/DevoutRelic.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Resources/SpireResource.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/SpireResource.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Devout/localization/eng/powers.json" beforeDir="false" afterPath="$PROJECT_DIR$/Devout/localization/eng/powers.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/BloodOfTheGods.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/BloodOfTheGods.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,6 +32,8 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/101ed96aa88b482f9ea59b8f1ad4f4fea27600/d3/c21c4cee/BowlbugRock.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/DevoutCard.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/PrayDevout.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Powers/Flagellance/LifestealPower.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Powers/FlagellantPower.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/MilkOfCreation.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/localization/deu/powers.json" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/localization/eng/cards.json" root0="FORCE_HIGHLIGHTING" />
@@ -41,61 +41,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="4.3458563098055146E-5" />
-      <entry key="MS500" value="0.1342685040891813" />
-      <entry key="S2" value="0.7438488426656888" />
-      <entry key="S5" value="2.022219463923555" />
-      <entry key="S10" value="4.224569084863049" />
-      <entry key="S30" value="8.798951254214495" />
-      <entry key="S60" value="11.048003389170884" />
-      <entry key="M2" value="12.759565511920753" />
-      <entry key="M5" value="14.803438687523071" />
-      <entry key="M10" value="16.88724827677603" />
-      <entry key="M15" value="18.690757377432334" />
-      <entry key="M30" value="22.410994077633614" />
-      <entry key="H1" value="25.775185714808757" />
-      <entry key="H2" value="28.09459013786123" />
-      <entry key="H4" value="29.464668822667324" />
-      <entry key="D1" value="30.73173617936595" />
-      <entry key="W1" value="30.961361026297535" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000002130277408" />
+      <entry key="S5" value="1.003244980495428" />
+      <entry key="S10" value="1.0817232558334915" />
+      <entry key="S30" value="1.7919947534496647" />
+      <entry key="S60" value="2.498837841554617" />
+      <entry key="M2" value="3.15383578901028" />
+      <entry key="M5" value="4.714811227253184" />
+      <entry key="M10" value="8.679935752042208" />
+      <entry key="M15" value="13.082345788057907" />
+      <entry key="M30" value="23.644030445384324" />
+      <entry key="H1" value="36.577498215495886" />
+      <entry key="H2" value="50.43824848516487" />
+      <entry key="H4" value="62.164315042776664" />
+      <entry key="D1" value="76.45271136519344" />
+      <entry key="W1" value="79.47662351934783" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000001804371825" />
-      <entry key="S2" value="1.020634632816576" />
-      <entry key="S5" value="1.2386080156297583" />
-      <entry key="S10" value="1.7431187377057051" />
-      <entry key="S30" value="3.1363266363994384" />
-      <entry key="S60" value="3.9015008125037034" />
-      <entry key="M2" value="4.406898886867733" />
-      <entry key="M5" value="5.021806697947863" />
-      <entry key="M10" value="5.9534315407143295" />
-      <entry key="M15" value="6.676318955402595" />
-      <entry key="M30" value="7.889234568934068" />
-      <entry key="H1" value="8.795150282654285" />
-      <entry key="H2" value="9.354088032096248" />
-      <entry key="H4" value="9.66528986232466" />
-      <entry key="D1" value="9.942501327422935" />
-      <entry key="W1" value="9.991742834159766" />
+      <entry key="MS100" value="1.321062787587988E-32" />
+      <entry key="MS500" value="4.259453410502429E-7" />
+      <entry key="S2" value="0.03408525947224022" />
+      <entry key="S5" value="0.42604898754703946" />
+      <entry key="S10" value="1.1719524403345567" />
+      <entry key="S30" value="2.580233359033381" />
+      <entry key="S60" value="3.200324240966709" />
+      <entry key="M2" value="3.5779445303878936" />
+      <entry key="M5" value="4.041336450238107" />
+      <entry key="M10" value="5.052059091360211" />
+      <entry key="M15" value="6.180311088080353" />
+      <entry key="M30" value="8.882468347408993" />
+      <entry key="H1" value="12.358678901463744" />
+      <entry key="H2" value="16.312555725302055" />
+      <entry key="H4" value="19.740845645889102" />
+      <entry key="D1" value="23.9525377833183" />
+      <entry key="W1" value="24.845442683815573" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.354522661346319E-5" />
-      <entry key="MS500" value="0.17286408838603554" />
-      <entry key="S2" value="1.1635934041813947" />
-      <entry key="S5" value="2.8411835823566984" />
-      <entry key="S10" value="5.606369246272806" />
-      <entry key="S30" value="11.690669481090367" />
-      <entry key="S60" value="14.794259158417423" />
-      <entry key="M2" value="17.078039897300595" />
-      <entry key="M5" value="19.785577708009484" />
-      <entry key="M10" value="22.817630359633576" />
-      <entry key="M15" value="25.349649101838267" />
-      <entry key="M30" value="30.289411274640912" />
-      <entry key="H1" value="34.564002765169896" />
-      <entry key="H2" value="37.44519905177917" />
-      <entry key="H4" value="39.128127827199386" />
-      <entry key="D1" value="40.67391838940411" />
-      <entry key="W1" value="40.95305791182039" />
+      <entry key="MS100" value="2.2091580912837278E-7" />
+      <entry key="MS500" value="0.04664937222551586" />
+      <entry key="S2" value="0.479746736914746" />
+      <entry key="S5" value="0.9842975871685695" />
+      <entry key="S10" value="1.7809182588169343" />
+      <entry key="S30" value="4.028239192188133" />
+      <entry key="S60" value="5.481926961999769" />
+      <entry key="M2" value="6.608767644493685" />
+      <entry key="M5" value="8.700605147354917" />
+      <entry key="M10" value="13.698416124383936" />
+      <entry key="M15" value="19.23597323083499" />
+      <entry key="M30" value="32.50796913136344" />
+      <entry key="H1" value="48.92372998592577" />
+      <entry key="H2" value="66.74286792489178" />
+      <entry key="H4" value="81.90046504217905" />
+      <entry key="D1" value="100.40431835009483" />
+      <entry key="W1" value="104.32192874481579" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -118,7 +118,7 @@
     &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
     &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;flagellance&quot;,
     &quot;last_opened_file_path&quot;: &quot;/home/quinn-teknon/Documents/Game Design/Card Games/Slay the Spire/modding/Context/Megadot/MegaDot_v4.5.1-stable_mono_linux.x86_64&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
