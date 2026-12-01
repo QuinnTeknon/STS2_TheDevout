@@ -11,11 +11,17 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b10718ac-31a6-47fe-8843-2b0fa7077969" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Flagellance/FlagellantPower.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Flagellance/LifestealPower.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Card/NResourceCost.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Player/NResourceCounter.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Devout/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Devout/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Devout/localization/eng/powers.json" beforeDir="false" afterPath="$PROJECT_DIR$/Devout/localization/eng/powers.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/BloodOfTheGods.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/BloodOfTheGods.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Devout.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/Devout.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Devout/localization/eng/static_hover_tips.json" beforeDir="false" afterPath="$PROJECT_DIR$/Devout/localization/eng/static_hover_tips.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/BlankCard.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/BlankCard.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Powers/DevoutPower.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/DevoutPower.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Powers/Flagellance/FlagellantPower.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Flagellance/FlagellantPower.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Relics/DevoutRelic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Relics/DevoutRelic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Resources/SpireResource.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Player/SpireResource.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Resources/SpireResourceCost.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Card/SpireResourceCost.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,8 +39,9 @@
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/DevoutCard.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/PrayDevout.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Powers/Flagellance/LifestealPower.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Powers/FlagellantPower.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/MilkOfCreation.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/System/Resources/Card/NResourceCost.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/System/Resources/NResourceCounter.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/localization/deu/powers.json" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/localization/eng/cards.json" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/localization/eng/powers.json" root0="FORCE_HIGHLIGHTING" />
@@ -43,59 +50,59 @@
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000002130277408" />
-      <entry key="S5" value="1.003244980495428" />
-      <entry key="S10" value="1.0817232558334915" />
-      <entry key="S30" value="1.7919947534496647" />
-      <entry key="S60" value="2.498837841554617" />
-      <entry key="M2" value="3.15383578901028" />
-      <entry key="M5" value="4.714811227253184" />
-      <entry key="M10" value="8.679935752042208" />
-      <entry key="M15" value="13.082345788057907" />
-      <entry key="M30" value="23.644030445384324" />
-      <entry key="H1" value="36.577498215495886" />
-      <entry key="H2" value="50.43824848516487" />
-      <entry key="H4" value="62.164315042776664" />
-      <entry key="D1" value="76.45271136519344" />
-      <entry key="W1" value="79.47662351934783" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0000000000001044" />
+      <entry key="M5" value="1.0000223635072216" />
+      <entry key="M10" value="1.019487959290299" />
+      <entry key="M15" value="1.2252073161892816" />
+      <entry key="M30" value="4.133530953274413" />
+      <entry key="H1" value="14.485148579488806" />
+      <entry key="H2" value="32.00333728022559" />
+      <entry key="H4" value="50.33709238854863" />
+      <entry key="D1" value="76.0910083231139" />
+      <entry key="W1" value="81.96845952962487" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.321062787587988E-32" />
-      <entry key="MS500" value="4.259453410502429E-7" />
-      <entry key="S2" value="0.03408525947224022" />
-      <entry key="S5" value="0.42604898754703946" />
-      <entry key="S10" value="1.1719524403345567" />
-      <entry key="S30" value="2.580233359033381" />
-      <entry key="S60" value="3.200324240966709" />
-      <entry key="M2" value="3.5779445303878936" />
-      <entry key="M5" value="4.041336450238107" />
-      <entry key="M10" value="5.052059091360211" />
-      <entry key="M15" value="6.180311088080353" />
-      <entry key="M30" value="8.882468347408993" />
-      <entry key="H1" value="12.358678901463744" />
-      <entry key="H2" value="16.312555725302055" />
-      <entry key="H4" value="19.740845645889102" />
-      <entry key="D1" value="23.9525377833183" />
-      <entry key="W1" value="24.845442683815573" />
+      <entry key="MS100" value="0.021492840908433498" />
+      <entry key="MS500" value="0.4639367382356413" />
+      <entry key="S2" value="0.8253054085126572" />
+      <entry key="S5" value="0.9260743948001795" />
+      <entry key="S10" value="0.9623275922471409" />
+      <entry key="S30" value="0.9872814551558965" />
+      <entry key="S60" value="0.9936203777881654" />
+      <entry key="M2" value="0.9968050851537174" />
+      <entry key="M5" value="0.9987342574150038" />
+      <entry key="M10" value="1.0085768382110918" />
+      <entry key="M15" value="1.0918475131946843" />
+      <entry key="M30" value="2.0851331436537137" />
+      <entry key="H1" value="5.319949678105857" />
+      <entry key="H2" value="10.644468249802742" />
+      <entry key="H4" value="16.179040869212837" />
+      <entry key="D1" value="23.926161098223663" />
+      <entry key="W1" value="25.690482073294703" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.2091580912837278E-7" />
-      <entry key="MS500" value="0.04664937222551586" />
-      <entry key="S2" value="0.479746736914746" />
-      <entry key="S5" value="0.9842975871685695" />
-      <entry key="S10" value="1.7809182588169343" />
-      <entry key="S30" value="4.028239192188133" />
-      <entry key="S60" value="5.481926961999769" />
-      <entry key="M2" value="6.608767644493685" />
-      <entry key="M5" value="8.700605147354917" />
-      <entry key="M10" value="13.698416124383936" />
-      <entry key="M15" value="19.23597323083499" />
-      <entry key="M30" value="32.50796913136344" />
-      <entry key="H1" value="48.92372998592577" />
-      <entry key="H2" value="66.74286792489178" />
-      <entry key="H4" value="81.90046504217905" />
-      <entry key="D1" value="100.40431835009483" />
-      <entry key="W1" value="104.32192874481579" />
+      <entry key="MS100" value="0.17075503237310918" />
+      <entry key="MS500" value="0.7144985709419295" />
+      <entry key="S2" value="1.2482792756053003" />
+      <entry key="S5" value="1.6092971149666608" />
+      <entry key="S10" value="1.784994891404106" />
+      <entry key="S30" value="1.9234150634940712" />
+      <entry key="S60" value="1.9610550838953915" />
+      <entry key="M2" value="1.980361444236239" />
+      <entry key="M5" value="1.9921399420769124" />
+      <entry key="M10" value="2.024685297542559" />
+      <entry key="M15" value="2.3144262342156066" />
+      <entry key="M30" value="6.215216295610406" />
+      <entry key="H1" value="19.800083378914962" />
+      <entry key="H2" value="42.64274313680349" />
+      <entry key="H4" value="66.51232354292748" />
+      <entry key="D1" value="100.01624283476701" />
+      <entry key="W1" value="107.65879983680723" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -109,6 +116,7 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
+    &quot;.NET Executable.Editor.executor&quot;: &quot;Run&quot;,
     &quot;.NET Executable.Play Mod.executor&quot;: &quot;Run&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;Publish to folder.Build Mod.executor&quot;: &quot;Run&quot;,
@@ -166,7 +174,7 @@
     </configuration>
     <configuration name="Editor" type="RunExe" factoryName=".NET Executable">
       <option name="EXE_PATH" value="$PROJECT_DIR$/../../Context/Megadot/MegaDot_v4.5.1-stable_mono_linux.x86_64" />
-      <option name="PROGRAM_PARAMETERS" value="--path './' --editor" />
+      <option name="PROGRAM_PARAMETERS" value="--path ./ --editor" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
       <option name="PASS_PARENT_ENVS" value="1" />
       <option name="ENV_FILE_PATHS" value="" />
@@ -198,7 +206,7 @@
     </configuration>
     <configuration name="Player" type="RunExe" factoryName=".NET Executable">
       <option name="EXE_PATH" value="$PROJECT_DIR$/../../Context/Megadot/MegaDot_v4.5.1-stable_mono_linux.x86_64" />
-      <option name="PROGRAM_PARAMETERS" value="--path './'" />
+      <option name="PROGRAM_PARAMETERS" value="--path ./" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
       <option name="PASS_PARENT_ENVS" value="1" />
       <option name="ENV_FILE_PATHS" value="" />

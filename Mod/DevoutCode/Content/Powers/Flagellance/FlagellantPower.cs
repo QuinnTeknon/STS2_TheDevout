@@ -1,4 +1,5 @@
 using Devout.DevoutCode.System.Resources;
+using Devout.DevoutCode.System.Resources.Player;
 using Godot;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Entities.Cards;
