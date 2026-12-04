@@ -1,12 +1,10 @@
-using Devout.DevoutCode.System.Resources;
-using Devout.DevoutCode.System.Resources.Player;
+using Devout.DevoutCode.System.Resources.Character;
 using Godot;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
-using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
 
 namespace Devout.DevoutCode.Content.Powers.Flagellance;
@@ -22,8 +20,8 @@ public class FlagellantPower : DevoutPower {
     private bool Blocked(Player? player) => player?.PlayerCombatState?.Hand.Cards.Any(card => card.Rarity is CardRarity.Curse) ?? true;
 
     public FlagellantPower() {
-        piety = new("piety", (new Vector2(0, -64), 180, -1));
-        penance = new("penance", (new Vector2(0, 64), -45, -1));
+        piety = new("piety", new((0, -64), 180, 1, 1));
+        penance = new("penance", new((0, 64), -45, 1, 1));
     }
 
     public override async Task AfterCurrentHpChanged(Creature creature, decimal delta) {

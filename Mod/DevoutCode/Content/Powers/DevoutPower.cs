@@ -1,8 +1,7 @@
 ﻿using BaseLib.Abstracts;
 using BaseLib.Extensions;
 using Devout.DevoutCode.System.Extensions;
-using Devout.DevoutCode.System.Resources;
-using Devout.DevoutCode.System.Resources.Player;
+using Devout.DevoutCode.System.Resources.Character;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
