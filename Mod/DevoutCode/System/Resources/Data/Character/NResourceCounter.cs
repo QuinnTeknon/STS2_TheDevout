@@ -7,7 +7,7 @@ using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes.HoverTips;
 
-namespace Devout.DevoutCode.System.Resources.Character;
+namespace Devout.DevoutCode.System.Resources.Data.Character;
 
 public partial class NResourceCounter : NResourceUI<SpireResource> {
 	public static (int x, int y) position = (0, 0);

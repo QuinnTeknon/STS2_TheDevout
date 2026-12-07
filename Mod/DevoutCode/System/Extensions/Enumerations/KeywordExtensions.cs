@@ -1,4 +1,4 @@
-namespace Devout.DevoutCode.System.Extensions;
+namespace Devout.DevoutCode.System.Extensions.Enumerations;
 
 public static class KeywordExtensions {
     

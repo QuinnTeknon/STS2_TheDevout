@@ -1,7 +1,5 @@
 using System.Diagnostics.Metrics;
 using Devout.DevoutCode.System.Extensions;
-using Devout.DevoutCode.System.Resources.Card;
-using Devout.DevoutCode.System.Resources.Character;
 using Godot;
 using HarmonyLib;
 using MegaCrit.Sts2.addons.mega_text;

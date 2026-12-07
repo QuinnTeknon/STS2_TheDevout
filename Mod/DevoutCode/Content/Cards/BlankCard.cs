@@ -1,19 +1,12 @@
 ﻿using BaseLib.Abstracts;
 using BaseLib.Extensions;
-using BaseLib.Utils;
-using Devout.DevoutCode.Content.Character;
 using Devout.DevoutCode.System.Extensions;
-using Devout.DevoutCode.System.Resources;
-using Devout.DevoutCode.System.Resources.Card;
-using Devout.DevoutCode.System.Resources.Character;
-using HarmonyLib;
+using Devout.DevoutCode.System.Resources.Data.Card;
+using Devout.DevoutCode.System.Resources.Data.Character;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
-using MegaCrit.Sts2.Core.Helpers;
-using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Models;
-using MegaCrit.Sts2.Core.Nodes.Vfx;
 
 namespace Devout.DevoutCode.Content.Cards;
 
@@ -57,12 +50,12 @@ public abstract class BlankCard : CustomCardModel {
         MainFile.Logger.Info($"TRYING TO PLAY '{GetType().ToString().Split(".").Last()}' FROM '{Pile}'...");
         await Play(context, play);
         SpendSpireResources();
-        //base.OnPlay(context, play);
     }
 
     public void SpendSpireResources() {
         foreach (SpireResourceCost cost in resources) {
-            cost.Counter?.Lose(cost.Get());
+            int val = cost.Get();
+            cost.Counter?.Lose(val == X ? (cost.Counter?.Amount ?? 0) : val);
         }
     }
 

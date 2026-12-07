@@ -3,7 +3,7 @@ using Godot;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Helpers;
 
-namespace Devout.DevoutCode.System.Extensions;
+namespace Devout.DevoutCode.System.Extensions.Enumerations;
 
 public static class UnplayabilityExtensions {
     [CustomEnum]

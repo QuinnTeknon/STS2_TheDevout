@@ -1,6 +1,7 @@
 using Devout.DevoutCode.Content.Cards;
 using Devout.DevoutCode.System.Extensions;
-using Devout.DevoutCode.System.Resources.Card;
+using Devout.DevoutCode.System.Extensions.Enumerations;
+using Devout.DevoutCode.System.Resources.Data.Card;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Models;

@@ -4,7 +4,6 @@ using Devout.DevoutCode.Content.Cards;
 using Devout.DevoutCode.Content.Powers;
 using Devout.DevoutCode.Content.Relics;
 using Devout.DevoutCode.System.Extensions;
-using Godot;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -13,7 +12,7 @@ using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes.Cards;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 
-namespace Devout.DevoutCode.System.Resources.Character;
+namespace Devout.DevoutCode.System.Resources.Data.Character;
 
 public class SpireResource : CustomResource {
     private string name;

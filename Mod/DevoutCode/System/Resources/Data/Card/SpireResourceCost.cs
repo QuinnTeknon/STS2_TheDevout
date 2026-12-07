@@ -1,15 +1,11 @@
 using BaseLib.Abstracts;
-using BaseLib.Utils;
 using Devout.DevoutCode.Content.Cards;
-using Devout.DevoutCode.System.Extensions;
-using Devout.DevoutCode.System.Resources.Character;
-using Godot;
+using Devout.DevoutCode.System.Extensions.Enumerations;
+using Devout.DevoutCode.System.Resources.Data.Character;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Models;
-using MegaCrit.Sts2.Core.Nodes.Cards;
-using MegaCrit.Sts2.Core.Nodes.Combat;
 
-namespace Devout.DevoutCode.System.Resources.Card;
+namespace Devout.DevoutCode.System.Resources.Data.Card;
 
 public class SpireResourceCost : CustomResourceCost<SpireResource> {
     public CardModel Model;
@@ -22,7 +18,7 @@ public class SpireResourceCost : CustomResourceCost<SpireResource> {
         Model = card;
     }
     
-    public int Get() => CostsX ? DevoutCard.X : GetWithModifiers(CostModifiers.Local);
+    public int Get() => CostsX ? BlankCard.X : GetWithModifiers(CostModifiers.Local);
 
     public bool Usable(out UnplayableReason reason) {
         reason = UnplayableReason.None;

@@ -1,15 +1,11 @@
 using Devout.DevoutCode.Content.Cards;
-using Devout.DevoutCode.System.Extensions;
-using Devout.DevoutCode.System.Resources.Character;
 using Godot;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Helpers;
-using MegaCrit.Sts2.Core.HoverTips;
-using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes.Cards;
 
-namespace Devout.DevoutCode.System.Resources.Card;
+namespace Devout.DevoutCode.System.Resources.Data.Card;
 
 public partial class NResourceCost : NResourceUI<SpireResourceCost> {
 	public static (int x, int y) position = (-198, -260);
