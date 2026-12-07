@@ -17,11 +17,11 @@ public class FlagellantPower : DevoutPower {
     public readonly SpireResource penance;
 
     private bool Active(Player? player) => player == Owner.Player && player?.Creature.CombatState?.CurrentSide == CombatSide.Player;
-    private bool Blocked(Player? player) => player?.PlayerCombatState?.Hand.Cards.Any(card => card.Rarity is CardRarity.Curse) ?? true;
+    private bool Blocked(Player? player) => false;
 
     public FlagellantPower() {
-        piety = new("piety", new((0, -64), 180, 1, 1));
-        penance = new("penance", new((0, 64), -45, 1, 1));
+        piety = new("piety", new((0, -64), 180, 1, -1));
+        penance = new("penance", new((0, 64), -45, 1, -1));
     }
 
     public override async Task AfterCurrentHpChanged(Creature creature, decimal delta) {

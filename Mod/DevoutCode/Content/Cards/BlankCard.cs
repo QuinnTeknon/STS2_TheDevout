@@ -6,10 +6,14 @@ using Devout.DevoutCode.System.Extensions;
 using Devout.DevoutCode.System.Resources;
 using Devout.DevoutCode.System.Resources.Card;
 using Devout.DevoutCode.System.Resources.Character;
+using HarmonyLib;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Helpers;
+using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Nodes.Vfx;
 
 namespace Devout.DevoutCode.Content.Cards;
 
@@ -27,13 +31,13 @@ public abstract class BlankCard : CustomCardModel {
     public override string PortraitPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".CardImagePath();
     public override string BetaPortraitPath => $"beta/{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".CardImagePath();
     
-    private Random random = new Random();
     protected override bool HasEnergyCostX => cost == X;
     public const int X = -2;
-    private int options = 3;
     public int cost;
 
     public IEnumerable<SpireResourceCost> resources = [];
+    public IEnumerable<(SpireResourceCost resource, UnplayableReason reason)> unusable = []; 
+    public SpireResourceCost? GetResource(string name) => resources.Where(res => res.Name == name).FirstOrDefault();
 
     public BlankCard(
         int cost,
@@ -52,11 +56,30 @@ public abstract class BlankCard : CustomCardModel {
             ArgumentNullException.ThrowIfNull(play.Target);
         MainFile.Logger.Info($"TRYING TO PLAY '{GetType().ToString().Split(".").Last()}' FROM '{Pile}'...");
         await Play(context, play);
+        SpendSpireResources();
         //base.OnPlay(context, play);
+    }
+
+    public void SpendSpireResources() {
+        foreach (SpireResourceCost cost in resources) {
+            cost.Counter?.Lose(cost.Get());
+        }
+    }
+
+    protected override bool IsPlayable => Playable();
+    protected virtual bool Playable() => !ShouldGlowRedInternal;
+    
+    protected override void AfterCloned() {
+        base.AfterCloned();
+        BlankCard card = (BlankCard) ModelDb.GetById<CardModel>(Id);
+        resources = [];
+        foreach (SpireResourceCost resource in card.resources) {
+            resources = resources.Append(resource.Clone(this));
+        }
+        //MainFile.Logger.Info($"CLONED[{this}]: [{String.Join(", ", card.resources)}] -> [{String.Join(", ", resources)}]");
     }
     
     public virtual Task AfterCardEnchanted(PlayerChoiceContext context, CardModel card) => Task.CompletedTask;
-    
     protected bool CheckResource(string name, SpireResource res, Player chara) => res.getName() == name && chara == Owner;
     public virtual Task AfterResourceModified(SpireResource res, int amount, Player spender, object? info = null) => Task.CompletedTask;
     public virtual Task AfterResourceSpent(SpireResource res, int amount, Player spender, object? info = null) => Task.CompletedTask;

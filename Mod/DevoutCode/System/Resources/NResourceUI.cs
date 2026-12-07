@@ -50,8 +50,8 @@ public partial class NResourceUI<T> : Control {
 
 	private Color DefaultText;
 	private Color DefaultOutline;
-	protected Color GetTextColour() => DefaultText;
-	protected Color GetTextOutline() => DefaultOutline;
+	protected virtual Color GetTextColour() => DefaultText;
+	protected virtual Color GetTextOutline() => DefaultOutline;
 	
 	public AbstractModel? Entity => null;
 	public virtual CharacterModel? Character => null;
@@ -74,20 +74,17 @@ public partial class NResourceUI<T> : Control {
 		_icon.Scale = Vector2.One * _scale;
 		_icon.Rotation = Single.DegreesToRadians(_rotation);
 		_label.Scale = Vector2.One * _textScale;
+		DefaultText = _label?.GetThemeColor(ThemeConstants.RichTextLabel.DefaultColor) ?? Colors.White;
+		DefaultOutline = _label?.GetThemeColor(ThemeConstants.RichTextLabel.FontOutlineColor) ?? Colors.Black;
 		//MainFile.Logger.Info($"Name is '{GetName()}' | Parent: {GetParent().GetType().Name} {(((Control) GetParent()).Visible ? "⛊" : "⛉")}: {((Control) GetParent()).GlobalPosition} | Descendants: {FindChildren("*", owned: false).Select(child => $"{child.GetType().Name} {(((Control) child).Visible ? "⛊" : "⛉")}: {((Control) child).GlobalPosition}").ToArray().Join()}");
 	}
 
 	public override void _Process(double delta) {
 		Visible = Active;
 		if (Visible) {
-			if (!_themeOverridden) {
-				DefaultText = _label?.GetThemeColor(ThemeConstants.RichTextLabel.DefaultColor) ?? Colors.White;
-				DefaultOutline = _label?.GetThemeColor(ThemeConstants.RichTextLabel.FontOutlineColor) ?? Colors.Black;
-				if (OverrideTheme) {
-					_label.AddThemeColorOverride(ThemeConstants.RichTextLabel.DefaultColor, GetTextColour());
-					_label.AddThemeColorOverride(ThemeConstants.RichTextLabel.FontOutlineColor, GetTextOutline());
-				}
-				_themeOverridden = true;
+			if (OverrideTheme) {
+				_label.AddThemeColorOverride(ThemeConstants.RichTextLabel.DefaultColor, GetTextColour());
+				_label.AddThemeColorOverride(ThemeConstants.RichTextLabel.FontOutlineColor, GetTextOutline());
 			}
 			_lerpCount = MathHelper.SmoothDamp(_lerpCount, Amount, ref _velocity, 0.1f, (float) delta);
 			SetResourceText();

@@ -32,12 +32,12 @@ public class Devout : PlaceholderCharacterModel {
         ModelDb.Card<StrikeDevout>(),
         ModelDb.Card<StrikeDevout>(),
         ModelDb.Card<StrikeDevout>(),
-        ModelDb.Card<StrikeDevout>(),
         ModelDb.Card<PrayDevout>(),
         ModelDb.Card<PrayDevout>(),
         ModelDb.Card<PrayDevout>(),
         ModelDb.Card<PrayDevout>(),
-        ModelDb.Card<PrayDevout>()
+        ModelDb.Card<DarkWrath>(),
+        ModelDb.Card<LastRites>(),
     ];
 
     public override IReadOnlyList<RelicModel> StartingRelics => [

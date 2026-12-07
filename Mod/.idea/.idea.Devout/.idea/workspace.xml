@@ -11,29 +11,24 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b10718ac-31a6-47fe-8843-2b0fa7077969" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Devout/images/charui/bigger_energy.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/DarkWrath.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/LastRites.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Card/NResourceCost.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Character/NResourceCounter.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Flagellance/PenanceCost.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Flagellance/PietyCost.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/NCardPatch.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/NResourceUI.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Devout/localization/eng/unusability.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DevoutCode/System/Extensions/Enumerations/UnplayabilityExtensions.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/UnplayabilityPatch.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Devout/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Devout/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Devout/images/charui/big_energy.png" beforeDir="false" afterPath="$PROJECT_DIR$/Devout/images/charui/big_energy.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Devout/localization/eng/cards.json" beforeDir="false" afterPath="$PROJECT_DIR$/Devout/localization/eng/cards.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Devout/scenes/ui/combat/resources/penance.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/Devout/scenes/ui/combat/resources/penance.tscn" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Devout/scenes/ui/combat/resources/piety.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/Devout/scenes/ui/combat/resources/piety.tscn" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/BlankCard.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/BlankCard.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/DevoutCard.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/DevoutCard.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Powers/DevoutPower.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/DevoutPower.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Character/Devout.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Character/Devout.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Powers/Flagellance/FlagellantPower.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Flagellance/FlagellantPower.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Relics/DevoutRelic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Relics/DevoutRelic.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Extensions/NodeExtensions.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Extensions/NodeExtensions.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/MainFile.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/MainFile.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Extensions/KeywordExtensions.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Extensions/Enumerations/KeywordExtensions.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Resources/Card/NResourceCost.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Card/NResourceCost.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DevoutCode/System/Resources/Card/SpireResourceCost.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Card/SpireResourceCost.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Resources/Player/NResourceCounter.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Resources/Player/SpireResource.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Character/SpireResource.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Resources/Flagellance/PenanceCost.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Flagellance/PenanceCost.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Resources/Flagellance/PietyCost.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Flagellance/PietyCost.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Resources/NResourceUI.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/NResourceUI.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,81 +38,98 @@
   <component name="DpaMonitoringSettings">
     <option name="firstShow" value="false" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JSON File" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/101ed96aa88b482f9ea59b8f1ad4f4fea27600/d3/c21c4cee/BowlbugRock.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/7ce634a3c0c1420d85bc41654c115d07117600/fc/49eba5b9/CustomResourceCost`1.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/73/93bf5558/CardModel.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/9e/b5d0c545/UnplayableReason.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/b1/84cecd82/UnplayableReasonExtensions.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/DevoutCard.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/PrayDevout.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Powers/Flagellance/LifestealPower.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/MilkOfCreation.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/System/Extensions/Enumerations/UnplayabilityExtensions.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/System/Resources/Card/NResourceCost.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/System/Resources/Flagellance/PietyCost.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/System/Resources/NCardPatch.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/System/Resources/NResourceUI.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/System/Resources/UnplayabilityPatch.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/localization/ara/combat_messages.json" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/localization/deu/combat_messages.json" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/localization/deu/powers.json" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/localization/eng/cards.json" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/localization/eng/combat_messages.json" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/localization/eng/events.json" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/localization/eng/extensions.json" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/localization/eng/powers.json" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0002342119089123" />
-      <entry key="S2" value="1.138262607669088" />
-      <entry key="S5" value="1.8368965655532097" />
-      <entry key="S10" value="3.2641811721635277" />
-      <entry key="S30" value="6.866796271552298" />
-      <entry key="S60" value="9.484666699346572" />
-      <entry key="M2" value="12.97357498271371" />
-      <entry key="M5" value="20.532382560197558" />
-      <entry key="M10" value="32.614727188744794" />
-      <entry key="M15" value="43.46995465349925" />
-      <entry key="M30" value="69.1483066795636" />
-      <entry key="H1" value="114.13086279313109" />
-      <entry key="H2" value="195.27938522136813" />
-      <entry key="H4" value="323.60662253357316" />
-      <entry key="D1" value="785.4834494903802" />
-      <entry key="W1" value="1120.9454184353444" />
+      <entry key="MS100" value="5.680093789812434E-29" />
+      <entry key="MS500" value="2.243216039043842E-6" />
+      <entry key="S2" value="0.03886546371259398" />
+      <entry key="S5" value="0.30312326487670666" />
+      <entry key="S10" value="0.7083046476694593" />
+      <entry key="S30" value="2.291491167197249" />
+      <entry key="S60" value="7.018707723554763" />
+      <entry key="M2" value="15.609724464906652" />
+      <entry key="M5" value="26.860120727040435" />
+      <entry key="M10" value="33.13550453509369" />
+      <entry key="M15" value="37.16880421874946" />
+      <entry key="M30" value="50.95848307128764" />
+      <entry key="H1" value="90.6829917568883" />
+      <entry key="H2" value="174.05097018758087" />
+      <entry key="H4" value="280.47717274569476" />
+      <entry key="D1" value="837.2846808498454" />
+      <entry key="W1" value="1599.140562636627" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.0065784808994065E-101" />
-      <entry key="MS500" value="7.252558325130156E-21" />
-      <entry key="S2" value="9.228333556153286E-6" />
-      <entry key="S5" value="0.009723869420002659" />
-      <entry key="S10" value="0.10473088146587486" />
-      <entry key="S30" value="0.6466081995013876" />
-      <entry key="S60" value="1.1095037418961524" />
-      <entry key="M2" value="1.4830839542604515" />
-      <entry key="M5" value="2.34678551564502" />
-      <entry key="M10" value="5.733291952521668" />
-      <entry key="M15" value="9.662984655627842" />
-      <entry key="M30" value="19.82274395872834" />
-      <entry key="H1" value="35.06165149690261" />
-      <entry key="H2" value="57.25212347670315" />
-      <entry key="H4" value="89.36645850575759" />
-      <entry key="D1" value="207.79173449569947" />
-      <entry key="W1" value="296.4791499233259" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000333027533996" />
+      <entry key="S2" value="1.0794954788530278" />
+      <entry key="S5" value="1.550242073535307" />
+      <entry key="S10" value="2.3597416998794585" />
+      <entry key="S30" value="3.923817083759542" />
+      <entry key="S60" value="4.818646436272972" />
+      <entry key="M2" value="5.649560487434592" />
+      <entry key="M5" value="6.827329834016917" />
+      <entry key="M10" value="8.131883768099891" />
+      <entry key="M15" value="10.000842735014166" />
+      <entry key="M30" value="18.17234435180448" />
+      <entry key="H1" value="38.019399814826414" />
+      <entry key="H2" value="72.5018092805408" />
+      <entry key="H4" value="111.08665909037026" />
+      <entry key="D1" value="260.4375713806852" />
+      <entry key="W1" value="455.68371875706504" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8827029962906549" />
-      <entry key="MS500" value="0.9755845355285119" />
-      <entry key="S2" value="1.130836670698726" />
-      <entry key="S5" value="1.8222865895741323" />
-      <entry key="S10" value="3.30418006899524" />
-      <entry key="S30" value="7.428558267100182" />
-      <entry key="S60" value="10.53091642372606" />
-      <entry key="M2" value="14.417370519096092" />
-      <entry key="M5" value="22.853492782604107" />
-      <entry key="M10" value="38.30804019573716" />
-      <entry key="M15" value="53.08295330266682" />
-      <entry key="M30" value="88.91428796820706" />
-      <entry key="H1" value="149.14102728020353" />
-      <entry key="H2" value="252.49034294509448" />
-      <entry key="H4" value="412.94224632566295" />
-      <entry key="D1" value="993.2644294658352" />
-      <entry key="W1" value="1417.4224723795996" />
+      <entry key="MS100" value="6.039293472358922E-23" />
+      <entry key="MS500" value="4.0274676674336906E-5" />
+      <entry key="S2" value="0.13691247018502412" />
+      <entry key="S5" value="0.9773284340472316" />
+      <entry key="S10" value="2.2585543238393035" />
+      <entry key="S30" value="5.524679662046056" />
+      <entry key="S60" value="11.321982695543788" />
+      <entry key="M2" value="20.923903349028077" />
+      <entry key="M5" value="33.522620705024444" />
+      <entry key="M10" value="41.17639288744994" />
+      <entry key="M15" value="47.10427483118491" />
+      <entry key="M30" value="69.08811100521552" />
+      <entry key="H1" value="128.6659946959423" />
+      <entry key="H2" value="246.51938894648583" />
+      <entry key="H4" value="391.5378981077652" />
+      <entry key="D1" value="1097.7107008958246" />
+      <entry key="W1" value="2054.821278913603" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{

@@ -1,7 +1,9 @@
 using BaseLib.Utils;
 using Devout.DevoutCode.Content.Cards;
+using Devout.DevoutCode.Content.Powers.Flagellance;
 using Devout.DevoutCode.System.Extensions;
 using Devout.DevoutCode.System.Resources.Card;
+using Devout.DevoutCode.System.Resources.Character;
 using Godot;
 using MegaCrit.Sts2.addons.mega_text;
 using MegaCrit.Sts2.Core.Models;
@@ -21,4 +23,7 @@ public class PenanceCost : SpireResourceCost {
     public PenanceCost(CardModel card, int value, bool X = false) : base(card, value, Title, value == DevoutCard.X || X) {
         Model = card;
     }
+    public override PenanceCost Clone(CardModel newCard) => new(newCard, Canonical, CostsX);
+
+    public override SpireResource? Counter => Model.Owner.Creature.GetPower<FlagellantPower>()?.penance;
 }
