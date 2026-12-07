@@ -3,7 +3,7 @@ using BaseLib.Extensions;
 using BaseLib.Utils;
 using Devout.DevoutCode.Content.Character;
 using Devout.DevoutCode.System.Extensions;
-using Devout.DevoutCode.System.Resources;
+using Devout.DevoutCode.System.Resources.Data.Character;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;

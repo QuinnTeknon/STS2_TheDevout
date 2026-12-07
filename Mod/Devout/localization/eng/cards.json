@@ -4,5 +4,10 @@
   "DEVOUT-DEFEND_DEVOUT.title": "Defend",
   "DEVOUT-DEFEND_DEVOUT.description": "Gain {Block:diff()} [gold]Block[/gold].",
   "DEVOUT-PRAY_DEVOUT.title": "Pray",
-  "DEVOUT-PRAY_DEVOUT.description": "Heal {Heal:diff()} HP.\nLose {HpLoss:diff()} HP."
+  "DEVOUT-PRAY_DEVOUT.description": "Heal {Heal:diff()} HP.\nLose {HpLoss:diff()} HP.",
+  
+  "DEVOUT-LAST_RITES.title": "Last Rites",
+  "DEVOUT-LAST_RITES.description": "Apply {Power:diff()} [gold]Charmed[/gold].\nLifesteal {Lifesteal:diff()} HP.",
+  "DEVOUT-DARK_WRATH.title": "Dark Wrath",
+  "DEVOUT-DARK_WRATH.description": "Deal {Damage:diff()} damage and apply {Power:diff()} [gold]Immolated[/gold] to ALL enemies."
 }

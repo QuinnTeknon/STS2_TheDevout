@@ -1,3 +1,6 @@
 {
-  
+  "PIETY_COUNT.title": "Piety",
+  "PIETY_COUNT.description": "Your current Piety ({PietyIcon}) count. The Devout gains {PietyIcon} when she gains HP on her turn. The Devout's cards may require {PietyIcon} to play.",
+  "PENANCE_COUNT.title": "Penance",
+  "PENANCE_COUNT.description": "Your current Penance ({PenanceIcon}) count. The Devout gains {PenanceIcon} when she loses HP on her turn. The Devout's cards may require {PenanceIcon} to play."
 }

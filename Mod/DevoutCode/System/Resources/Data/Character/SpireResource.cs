@@ -3,7 +3,7 @@ using BaseLib.Utils;
 using Devout.DevoutCode.Content.Cards;
 using Devout.DevoutCode.Content.Powers;
 using Devout.DevoutCode.Content.Relics;
-using Godot;
+using Devout.DevoutCode.System.Extensions;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -12,41 +12,43 @@ using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes.Cards;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 
-namespace Devout.DevoutCode.System.Resources;
+namespace Devout.DevoutCode.System.Resources.Data.Character;
 
 public class SpireResource : CustomResource {
     private string name;
-    private Player player;
-    
     public string getName() => name;
     
+    public NResourceCounter Counter;
+    private readonly AddedNode<NEnergyCounter, NResourceCounter> link;
+    
     public SpireResource() : base("resource") {}
-    public SpireResource(string title, (Vector2, int, int) transform) : base(title) {
+    public SpireResource(string title, NodeExtensions.Transform transform) : base(title) {
         name = title;
+        link = new(parent => NResourceUI<SpireResource>.CreateUI<NResourceCounter, SpireResource>(this, title, transform, 1));
     }
     
     public async Task Set(Decimal amount, object? info = null) {
-        if (CombatManager.Instance.IsEnding || player?.PlayerCombatState == null)
+        if (CombatManager.Instance.IsEnding || Owner?.PlayerCombatState == null)
             return;
         Amount = (int) amount;
-        await updateCardVisuals(player);
-        await AfterModified(player.Creature.CombatState, (int) amount, player, info);
+        await updateCardVisuals(Owner);
+        await AfterModified(Owner.Creature.CombatState, (int) amount, Owner, info);
     }
     
     public async Task Gain(Decimal amount, object? info = null) {
-        if (CombatManager.Instance.IsEnding || player?.PlayerCombatState == null)
+        if (CombatManager.Instance.IsEnding || Owner?.PlayerCombatState == null)
             return;
         Amount += (int) amount;
-        await updateCardVisuals(player);
-        await AfterGained(player.Creature.CombatState, (int) amount, player, info);
+        await updateCardVisuals(Owner);
+        await AfterGained(Owner.Creature.CombatState, (int) amount, Owner, info);
     }
     
     public async Task Lose(Decimal amount, object? info = null) {
-        if (CombatManager.Instance.IsEnding || player?.PlayerCombatState == null)
+        if (CombatManager.Instance.IsEnding || Owner?.PlayerCombatState == null)
             return;
         Amount -= (int) amount;
-        await updateCardVisuals(player);
-        await AfterLost(player.Creature.CombatState, (int) amount, player, info);
+        await updateCardVisuals(Owner);
+        await AfterLost(Owner.Creature.CombatState, (int) amount, Owner, info);
     }
     
     private Task AfterModified(ICombatState state, int amount, Player modifier, object? info = null) {
@@ -99,17 +101,15 @@ public class SpireResource : CustomResource {
     public async Task updateCardVisuals(Player player) {
         MainFile.Logger.Info($"Updating cards [{String.Join(", ", player.PlayerCombatState.Hand.Cards)}] in hand.");
         foreach (CardModel card in player.PlayerCombatState.Hand.Cards) {
-            await Task.Run(() => {
-                var instance = NCard.FindOnTable(card);
-                if (instance is { Model: not null }) {
-                    instance.UpdateVisuals(PileType.Hand, CardPreviewMode.Normal);
-                    MainFile.Logger.Info($" - Updated {card} in hand.");
-                }
-            });
+            var instance = NCard.FindOnTable(card);
+            if (instance is { Model: not null }) {
+                instance.UpdateVisuals(PileType.Hand, CardPreviewMode.Normal);
+                MainFile.Logger.Info($" - Updated {card} in hand.");
+            }
         }
     }
     
     public void SetPlayer(Creature creature) {
-        player = creature.Player ?? null;
+        Owner = creature.Player ?? null;
     }
 }

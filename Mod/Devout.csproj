@@ -33,7 +33,6 @@
 
     <ItemGroup>
         <PackageReference Include="Alchyr.Sts2.BaseLib" Version="*" PrivateAssets="All"/>
-        <PackageReference Include="Krafs.Publicizer" Version="2.3.0" PrivateAssets="All"/>
         <PackageReference Include="Alchyr.Sts2.ModAnalyzers" Version="*"/>
         <!-- Generates a .pck file when building if only using simple assets. May not work on all setups. Uncomment to test. -->
         <!-- <PackageReference Include="BSchneppe.StS2.PckPacker" Version="0.1.1" PrivateAssets="All" /> -->
@@ -62,6 +61,8 @@
     </ItemGroup>
 
     <ItemGroup>
+        <Folder Include="DevoutCode\System\Resources\Data\" />
+        <Folder Include="DevoutCode\System\Resources\Patches\" />
         <Folder Include="Devout\images\card_portraits\big\"/>
         <Folder Include="Devout\images\powers\big\"/>
         <Folder Include="Devout\images\relics\big\"/>

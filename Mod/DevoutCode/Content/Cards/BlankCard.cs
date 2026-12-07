@@ -1,9 +1,8 @@
 ﻿using BaseLib.Abstracts;
 using BaseLib.Extensions;
-using BaseLib.Utils;
-using Devout.DevoutCode.Content.Character;
 using Devout.DevoutCode.System.Extensions;
-using Devout.DevoutCode.System.Resources;
+using Devout.DevoutCode.System.Resources.Data.Card;
+using Devout.DevoutCode.System.Resources.Data.Character;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -25,11 +24,14 @@ public abstract class BlankCard : CustomCardModel {
     public override string PortraitPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".CardImagePath();
     public override string BetaPortraitPath => $"beta/{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".CardImagePath();
     
-    private Random random = new Random();
     protected override bool HasEnergyCostX => cost == X;
     public const int X = -2;
-    private int options = 3;
     public int cost;
+    
+    public Random random = new();
+    public IEnumerable<SpireResourceCost> resources = [];
+    public IEnumerable<(SpireResourceCost instance, UnplayableReason reason)> unusable = []; 
+    public SpireResourceCost? GetResource(string name) => resources.Where(res => res.Name == name).FirstOrDefault();
 
     public BlankCard(
         int cost,
@@ -48,11 +50,30 @@ public abstract class BlankCard : CustomCardModel {
             ArgumentNullException.ThrowIfNull(play.Target);
         MainFile.Logger.Info($"TRYING TO PLAY '{GetType().ToString().Split(".").Last()}' FROM '{Pile}'...");
         await Play(context, play);
-        //base.OnPlay(context, play);
+        SpendSpireResources();
+    }
+
+    public void SpendSpireResources() {
+        foreach (SpireResourceCost cost in resources) {
+            int val = cost.Get();
+            cost.Counter?.Lose(val == X ? (cost.Counter?.Amount ?? 0) : val);
+        }
+    }
+
+    protected override bool IsPlayable => Playable();
+    protected virtual bool Playable() => !ShouldGlowRedInternal;
+    
+    protected override void AfterCloned() {
+        base.AfterCloned();
+        BlankCard card = (BlankCard) ModelDb.GetById<CardModel>(Id);
+        resources = [];
+        foreach (SpireResourceCost resource in card.resources) {
+            resources = resources.Append(resource.Clone(this));
+        }
+        //MainFile.Logger.Info($"CLONED[{this}]: [{String.Join(", ", card.resources)}] -> [{String.Join(", ", resources)}]");
     }
     
     public virtual Task AfterCardEnchanted(PlayerChoiceContext context, CardModel card) => Task.CompletedTask;
-    
     protected bool CheckResource(string name, SpireResource res, Player chara) => res.getName() == name && chara == Owner;
     public virtual Task AfterResourceModified(SpireResource res, int amount, Player spender, object? info = null) => Task.CompletedTask;
     public virtual Task AfterResourceSpent(SpireResource res, int amount, Player spender, object? info = null) => Task.CompletedTask;
