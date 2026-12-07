@@ -16,6 +16,6 @@ public abstract class DevoutCard : BlankCard {
         base(cost, type, rarity, target)
     {
         resources = resources.Append(new PietyCost(this, flagellant.piety))
-            .Append(new PenanceCost(this, flagellant.penance));
+                             .Append(new PenanceCost(this, flagellant.penance));
     }
 }

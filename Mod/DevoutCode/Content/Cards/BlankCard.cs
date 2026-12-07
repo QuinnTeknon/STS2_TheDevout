@@ -27,9 +27,10 @@ public abstract class BlankCard : CustomCardModel {
     protected override bool HasEnergyCostX => cost == X;
     public const int X = -2;
     public int cost;
-
+    
+    public Random random = new();
     public IEnumerable<SpireResourceCost> resources = [];
-    public IEnumerable<(SpireResourceCost resource, UnplayableReason reason)> unusable = []; 
+    public IEnumerable<(SpireResourceCost instance, UnplayableReason reason)> unusable = []; 
     public SpireResourceCost? GetResource(string name) => resources.Where(res => res.Name == name).FirstOrDefault();
 
     public BlankCard(
