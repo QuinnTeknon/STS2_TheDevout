@@ -61,7 +61,6 @@
     </ItemGroup>
 
     <ItemGroup>
-        <Folder Include="DevoutCode\Content\Powers\Debuffs\" />
         <Folder Include="DevoutCode\System\Resources\Data\" />
         <Folder Include="DevoutCode\System\Resources\Patches\" />
         <Folder Include="Devout\images\card_portraits\big\"/>

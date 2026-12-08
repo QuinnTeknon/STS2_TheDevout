@@ -53,7 +53,7 @@ public class GeneralCmd {
         card.EnergyCost.AddThisTurn(-amount);
     }
     
-    public static async Task LoseHP(PlayerChoiceContext context, Creature creature, decimal number, CardModel source, CardPlay? play) {
+    public static async Task LoseHP(PlayerChoiceContext context, Creature creature, decimal number, CardModel? source, CardPlay? play) {
         await CreatureCmd.Damage(context, creature, number, ValueProp.Unblockable | ValueProp.Unpowered | ValueProp.Move, source, play);
     }
     
