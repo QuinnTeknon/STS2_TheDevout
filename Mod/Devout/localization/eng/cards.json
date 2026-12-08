@@ -7,7 +7,12 @@
   "DEVOUT-PRAY_DEVOUT.description": "Heal {Heal:diff()} HP.\nLose {HpLoss:diff()} HP.",
   
   "DEVOUT-LAST_RITES.title": "Last Rites",
-  "DEVOUT-LAST_RITES.description": "Apply {Power:diff()} [gold]Charmed[/gold].\nLifesteal {Lifesteal:diff()} HP.",
+  "DEVOUT-LAST_RITES.description": "Apply {Charmed:diff()} [gold]Charmed[/gold].\nApply {Lifesteal:diff()} [gold]Lifesteal[/gold].",
+  "DEVOUT-COMPLINE_TOLL.title": "Compline Toll",
+  "DEVOUT-COMPLINE_TOLL.description": "Apply {Charmed:diff()} [gold]Charmed[/gold].\nApply {Lifesteal:diff()} [gold]Lifesteal[/gold], and if the enemy has {Judgement:diff()} or less HP, set their HP to 0.",
+  
   "DEVOUT-DARK_WRATH.title": "Dark Wrath",
-  "DEVOUT-DARK_WRATH.description": "Deal {Damage:diff()} damage and apply {Power:diff()} [gold]Immolated[/gold] to ALL enemies."
+  "DEVOUT-DARK_WRATH.description": "Deal {Damage:diff()} damage {IfUpgraded:show:{HitCount:choose(3):thrice|{HitCount:diff()} times}|{HitCount:choose(2):twice|{HitCount:diff()} times}} and apply {Immolated:diff()} [gold]Immolated[/gold] to ALL enemies.",
+  "DEVOUT-DIES_IRAE.title": "Dies Irae",
+  "DEVOUT-DIES_IRAE.description": "Deal {Damage:diff()} damage {HitCount:diff()} times and apply {Immolated:diff()} [gold]Immolated[/gold] to ALL enemies."
 }

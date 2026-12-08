@@ -10,9 +10,13 @@ public class LifestealPower : DevoutPower {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Single;
 
-    public async Task Activate() {
+    public override async Task BeforeDeath(Creature creature) {
+        if (creature != Owner)
+            return;
+        if (Applier == null)
+            return;
         Flash();
-        await Cmd.Wait(0.25f);
+        await CreatureCmd.Heal(Applier, Amount);
         RemoveInternal();
     }
 

@@ -26,9 +26,7 @@ public class FlagellantPower : DevoutPower {
 
     public override async Task AfterCurrentHpChanged(Creature creature, decimal delta) {
         if (Active(creature.Player)) {
-            if (creature.HasPower<LifestealPower>()) {
-                await creature.GetPower<LifestealPower>()?.Activate();
-            } else if (!Blocked(creature.Player)) {
+            if (!Blocked(creature.Player)) {
                 switch (Math.Sign(delta)) {
                     case +1: await piety.Gain(Amount, info: delta); break;
                     case -1: await penance.Gain(Amount, info: Math.Abs(delta)); break;

@@ -18,9 +18,3 @@ packages/
 art/
 *.od*
 milk_of_life*.png
-
-Mod/Devout/images/charui/big_energy.png
-Mod/Devout/images/charui/bigger_energy.png
-Mod/DevoutCode/Content/Cards/Starters/LastRites.cs 
-Mod/DevoutCode/Content/Cards/Starters/DarkWrath.cs
-Mod/Devout/localization/eng/cards.json

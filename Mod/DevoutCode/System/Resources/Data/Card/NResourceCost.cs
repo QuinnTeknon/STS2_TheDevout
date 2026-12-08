@@ -40,7 +40,7 @@ public partial class NResourceCost : NResourceUI<SpireResourceCost> {
 	protected CardCostColor GetCostColour() {
 		CardCostColor colour = CardCostColor.Unmodified;
 		SpireResourceCost? res = Resource;
-		if (res != null && Entity?.Model.Pile.Type == PileType.Hand) {
+		if (res != null && (Entity?.Model?.Pile?.Type ?? PileType.None) == PileType.Hand) {
 			switch (res.Usable(out UnplayableReason reason)) {
 				case true:
 					switch (Math.Sign(res.Get() - res.Canonical)) {

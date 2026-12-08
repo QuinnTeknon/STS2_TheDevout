@@ -1,13 +1,13 @@
 ﻿using BaseLib.Abstracts;
 using BaseLib.Utils.NodeFactories;
 using Devout.DevoutCode.Content.Cards.Starters;
+using Devout.DevoutCode.Content.Cards.Starters.Penance;
+using Devout.DevoutCode.Content.Cards.Starters.Piety;
 using Devout.DevoutCode.Content.Relics.Starters;
 using Devout.DevoutCode.System.Extensions;
 using Godot;
 using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Models;
-using MegaCrit.Sts2.Core.Models.Cards;
-using MegaCrit.Sts2.Core.Models.Relics;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
 
 namespace Devout.DevoutCode.Content.Character;
