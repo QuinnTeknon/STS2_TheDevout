@@ -7,7 +7,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Powers;
 
-namespace Devout.DevoutCode.Content.Relics.Starters;
+namespace Devout.DevoutCode.Content.Relics.Starters.Blood;
 
 public class BloodOfTheGods : DevoutRelic {
     public override RelicRarity Rarity => RelicRarity.Starter;

@@ -8,7 +8,7 @@
   "DEVOUT-LIFESTEAL_POWER.title": "Lifesteal",
 
   "DEVOUT-IMMOLATED_POWER.description": "When you gain [gold]Penance[/gold], this creature loses HP, equal to the HP you lost plus its number of stacks.",
-  "DEVOUT-IMMOLATED_POWER.smartDescription": "When [gold]{Applier}[/gold] gains [gold]Penance[/gold], this creature loses {CalculatedDamage} HP.",
+  "DEVOUT-IMMOLATED_POWER.smartDescription": "When [gold]{Applier}[/gold] gains [gold]Penance[/gold], this creature loses [blue]{Amount}[/blue] HP, plus the HP [gold]{Applier}[/gold] lost.",
   "DEVOUT-IMMOLATED_POWER.title": "Immolated",
 
   "DEVOUT-CHARMED_POWER.description": "Decrease attack damage the enemy deals to you this turn.",

@@ -11,6 +11,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Nodes.Rooms;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
 using MegaCrit.Sts2.Core.Platform;
@@ -30,17 +31,21 @@ public class ImmolatedPower : DevoutPower {
         return Task.CompletedTask;
     }
 
-    public override async Task AfterResourceGained(SpireResource res, int amount, Player gainer, object? info = null) {
+    public override Task AfterResourceGained(SpireResource res, int amount, Player gainer, object? info = null) {
         if (CheckResource("penance", res, gainer)) {
-            NFireBurstVfx child = NFireBurstVfx.Create(Owner, 0.75f);
-            child.Modulate = Colors.Blue.Blend(Colors.BlueViolet.Alpha(0.33)).Blend(Colors.Black.Alpha(0.5));
-            NCombatRoom.Instance?.CombatVfxContainer.AddChildSafely(child);
-            await GeneralCmd.LoseHP(new ThrowingPlayerChoiceContext(), Owner, (int)(info ?? 1), null, null);
+            NCreature? creature = NCombatRoom.Instance?.GetCreatureNode(Owner);
+            NFireBurstVfx? fire = NFireBurstVfx.Create((creature.GetTopOfHitbox() + creature.GetBottomOfHitbox()) / 2, 0.75f, Colors.Gray);
+            if (fire != null) {
+                fire.ApplyTint(Colors.SkyBlue);
+                NCombatRoom.Instance?.CombatVfxContainer.AddChildSafely(fire);
+            }
+            GeneralCmd.LoseHP(new ThrowingPlayerChoiceContext(), Owner, Amount + (int) ((decimal?) info ?? 1), null, null);
         }
+        return Task.CompletedTask;
     }
 
     public override async Task AfterSideTurnEnd(PlayerChoiceContext context, CombatSide side, IEnumerable<Creature> participants) {
         if (side == Owner.Side)
-            await PowerCmd.Remove(this);
+            await PowerCmd.TickDownDuration(this);
     }
 }

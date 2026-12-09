@@ -3,16 +3,26 @@
   "DEVOUT-STRIKE_DEVOUT.description": "Deal {Damage:diff()} damage.",
   "DEVOUT-DEFEND_DEVOUT.title": "Defend",
   "DEVOUT-DEFEND_DEVOUT.description": "Gain {Block:diff()} [gold]Block[/gold].",
+  "DEVOUT-FLAY_DEVOUT.title": "Flay",
+  "DEVOUT-FLAY_DEVOUT.description": "Deal {Damage:diff()} damage.\nLose {HpLoss:diff()} HP.",
   "DEVOUT-PRAY_DEVOUT.title": "Pray",
-  "DEVOUT-PRAY_DEVOUT.description": "Heal {Heal:diff()} HP.\nLose {HpLoss:diff()} HP.",
+  "DEVOUT-PRAY_DEVOUT.description": "Heal {Heal:diff()} HP.",
   
   "DEVOUT-LAST_RITES.title": "Last Rites",
   "DEVOUT-LAST_RITES.description": "Apply {Charmed:diff()} [gold]Charmed[/gold].\nApply {Lifesteal:diff()} [gold]Lifesteal[/gold].",
   "DEVOUT-COMPLINE_TOLL.title": "Compline Toll",
   "DEVOUT-COMPLINE_TOLL.description": "Apply {Charmed:diff()} [gold]Charmed[/gold].\nApply {Lifesteal:diff()} [gold]Lifesteal[/gold], and if the enemy has {Judgement:diff()} or less HP, set their HP to 0.",
+
+  "DEVOUT-WEIGHT_OF_SIN.title": "Weight of Sin",
+  "DEVOUT-WEIGHT_OF_SIN.description": "Deal {CalculatedDamage:diff()} damage.\nDeals {ExtraDamage:diff()} additional damage for each [gold]Immolated[/gold] on the enemy.",
   
-  "DEVOUT-DARK_WRATH.title": "Dark Wrath",
-  "DEVOUT-DARK_WRATH.description": "Deal {Damage:diff()} damage {IfUpgraded:show:{HitCount:choose(3):thrice|{HitCount:diff()} times}|{HitCount:choose(2):twice|{HitCount:diff()} times}} and apply {Immolated:diff()} [gold]Immolated[/gold] to ALL enemies.",
+  "DEVOUT-MERCIFUL_GRASP.title": "Merciful Grasp",
+  "DEVOUT-MERCIFUL_GRASP.description": "Deal {CalculatedDamage:diff()} damage, plus {ExtraDamage:diff()} additional damage for each [gold]Immolated[/gold] on the enemy.\nIf this kills an enemy,\u2028heal {Heal:diff()} HP.",
+  "DEVOUT-DAMNATIO.title": "Damnatio",
+  "DEVOUT-DAMNATIO.description": "Deal {CalculatedDamage:diff()} damage, plus {ExtraDamage:diff()} additional damage for each [gold]Immolated[/gold] on the enemy.\nIf the enemy has {Judgement:diff()} or less HP, set their HP to 0, and if they are killed, heal {Heal:diff()} HP.",
+  
+  "DEVOUT-RIGHTEOUS_WRATH.title": "Righteous Wrath",
+  "DEVOUT-RIGHTEOUS_WRATH.description": "Deal {Damage:diff()} damage {IfUpgraded:show:{HitCount:choose(3):thrice|{HitCount:diff()} times}|{HitCount:choose(2):twice|{HitCount:diff()} times}} and apply {Immolated:diff()} [gold]Immolated[/gold] to ALL enemies.",
   "DEVOUT-DIES_IRAE.title": "Dies Irae",
   "DEVOUT-DIES_IRAE.description": "Deal {Damage:diff()} damage {HitCount:diff()} times and apply {Immolated:diff()} [gold]Immolated[/gold] to ALL enemies."
 }
