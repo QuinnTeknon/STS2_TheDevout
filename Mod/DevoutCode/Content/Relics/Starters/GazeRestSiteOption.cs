@@ -1,5 +1,6 @@
+using BaseLib.Abstracts;
 using Devout.DevoutCode.Content.Relics.Starters.Eyes;
-
+using Devout.DevoutCode.System.Extensions;
 using Godot;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
@@ -16,8 +17,9 @@ using MegaCrit.Sts2.Core.Nodes.Vfx.Utilities;
 
 namespace Devout.DevoutCode.Content.Relics.Starters;
 
-public class GazeRestSiteOption : RestSiteOption {
+public class GazeRestSiteOption : CustomRestSiteOption {
     public override string OptionId => "GAZE";
+    public override string CustomIconPath => $"option_{OptionId.ToLowerInvariant()}.png".RestSiteOptionImagePath();
 
     public RelicModel?[] GazeRelics => [Owner.GetRelic<StoneHumidifier>(), Owner.GetRelic<RegalPillow>()];
     

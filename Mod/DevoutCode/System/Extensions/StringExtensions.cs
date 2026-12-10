@@ -75,4 +75,12 @@ public static class StringExtensions {
     public static string CharacterUiPath(this string path) {
         return Path.Join(MainFile.ResPath, "images", "charui", path);
     }
+    
+    public static string RestSiteOptionImagePath(this string path) {
+        path = Path.Join(MainFile.ResPath, "images", "ui", "rest_site", path);
+        if (ResourceLoader.Exists(path)) return path;
+
+        MainFile.Logger.Info("Could not find rest option image path: " + path);
+        return Path.Join(MainFile.ResPath, "images", "ui", "rest_site", "option.png");
+    }
 }

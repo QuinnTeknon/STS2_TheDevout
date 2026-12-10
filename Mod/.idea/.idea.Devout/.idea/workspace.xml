@@ -11,47 +11,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b10718ac-31a6-47fe-8843-2b0fa7077969" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Devout/localization/eng/enchantments.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/PowerCard.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/Inquisition.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/Ruminate.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/Sacrament.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/WardingWord.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Rare/Eclipse.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Rare/Iddrasil.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Rare/KinderDays.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Rare/LimitBreak.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Rare/TheWord.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/Bullstomp.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/Flagellance.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/Hearthlight.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/HymnOfSanctuary.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/Liturgy.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/Martyrdom.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/StrengthFromPain.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/SimplePowerCard.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Enchantments/DevoutEnchantment.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Enchantments/Simple/Soulflames/Snuffed.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Enchantments/Simple/Soulflames/Soulflame.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Buffs/Complex/HearthlightPower.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Buffs/Complex/KinderDaysPower.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Buffs/Simple/MartyrdomPower.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevoutCode/System/Extensions/TypeExtensions.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Devout/images/ui/rest_site/option_gaze.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Devout/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Devout/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Devout/localization/eng/cards.json" beforeDir="false" afterPath="$PROJECT_DIR$/Devout/localization/eng/cards.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Devout/localization/eng/powers.json" beforeDir="false" afterPath="$PROJECT_DIR$/Devout/localization/eng/powers.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/DevoutCard.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/DevoutCard.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Shelved/LastRites/ComplineToll.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/Shelved/LastRites/ComplineToll.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Shelved/LastRites/LastRites.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/Shelved/LastRites/LastRites.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Shelved/MercifulGrasp/Damnatio.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/Shelved/MercifulGrasp/Damnatio.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Shelved/MercifulGrasp/MercifulGrasp.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/Shelved/MercifulGrasp/MercifulGrasp.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Shelved/RighteousWrath/DiesIrae.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/Shelved/RighteousWrath/DiesIrae.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Shelved/RighteousWrath/RighteousWrath.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/Shelved/RighteousWrath/RighteousWrath.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Shelved/WeightOfSin/WeightOfSin.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Character/Devout.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Character/Devout.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Powers/Debuffs/CharmedPower.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Debuffs/Simple/CharmedPower.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Powers/Debuffs/ImmolatedPower.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Debuffs/Simple/ImmolatedPower.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Resources/Data/Card/NResourceCost.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Data/Card/NResourceCost.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/GazeRestSiteOption.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/GazeRestSiteOption.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Extensions/StringExtensions.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Extensions/StringExtensions.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -88,6 +51,7 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/9e/b5d0c545/UnplayableReason.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/b1/84cecd82/UnplayableReasonExtensions.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/ca/fe6201de/CombatManager.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/d1/d26d70a2/Girya.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/DevoutCard.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/Inquisition.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/Ruminate.cs" root0="FORCE_HIGHLIGHTING" />
@@ -108,7 +72,6 @@
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Powers/Flagellance/LifestealPower.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/Eyes/EyeOfFire.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/GazeRestSiteOption.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/SimplePowerCard.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/System/Components/DynamicVars/LifestealVar.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/System/Extensions/Enumerations/UnplayabilityExtensions.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/System/Extensions/TypeExtensions.cs" root0="FORCE_HIGHLIGHTING" />
@@ -129,60 +92,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0000000135257507" />
-      <entry key="M5" value="1.00776354368989" />
-      <entry key="M10" value="1.8085903017488438" />
-      <entry key="M15" value="5.084182620336349" />
-      <entry key="M30" value="23.853530175251482" />
-      <entry key="H1" value="66.7865637622988" />
-      <entry key="H2" value="151.792833937884" />
-      <entry key="H4" value="301.67791131167553" />
-      <entry key="D1" value="1264.697239054424" />
-      <entry key="W1" value="2544.079091512033" />
+      <entry key="MS500" value="1.0000000001188614" />
+      <entry key="S2" value="1.0033018722075406" />
+      <entry key="S5" value="1.1017428981338044" />
+      <entry key="S10" value="1.3189716259070772" />
+      <entry key="S30" value="1.683256886139947" />
+      <entry key="S60" value="1.8265935434903584" />
+      <entry key="M2" value="1.9091718998574243" />
+      <entry key="M5" value="1.9626278046610728" />
+      <entry key="M10" value="1.9811359766419092" />
+      <entry key="M15" value="1.9873841101959924" />
+      <entry key="M30" value="1.9936721719156727" />
+      <entry key="H1" value="2.00191817433938" />
+      <entry key="H2" value="3.3231986968200427" />
+      <entry key="H4" value="30.182418960200284" />
+      <entry key="D1" value="853.911209193253" />
+      <entry key="W1" value="2406.4593437160675" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="2.171622183929576E-218" />
-      <entry key="S10" value="2.931567947061463E-109" />
-      <entry key="S30" value="1.918084080316475E-36" />
-      <entry key="S60" value="3.3473116535019634E-18" />
-      <entry key="M2" value="5.149127211895977E-9" />
-      <entry key="M5" value="0.0023003286366141728" />
-      <entry key="M10" value="0.21361470040102767" />
-      <entry key="M15" value="1.0325435439361268" />
-      <entry key="M30" value="5.585763194207622" />
-      <entry key="H1" value="16.36438266079389" />
-      <entry key="H2" value="38.530398032708845" />
-      <entry key="H4" value="81.60594011549415" />
-      <entry key="D1" value="382.10180314451134" />
-      <entry key="W1" value="744.1592136287869" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="2.7037760324680485E-265" />
+      <entry key="M2" value="1.4634264615882594E-132" />
+      <entry key="M5" value="8.774952997064532E-53" />
+      <entry key="M10" value="4.172137307060528E-26" />
+      <entry key="M15" value="3.475841892235226E-17" />
+      <entry key="M30" value="3.2408455846586783E-8" />
+      <entry key="H1" value="0.001246486375224456" />
+      <entry key="H2" value="0.3362772213193314" />
+      <entry key="H4" value="7.623751813145087" />
+      <entry key="D1" value="257.3871829793388" />
+      <entry key="W1" value="703.3195604850547" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.04697951421202E-7" />
-      <entry key="MS500" value="0.04594335426215753" />
-      <entry key="S2" value="0.462973011263662" />
-      <entry key="S5" value="0.7348898852047243" />
-      <entry key="S10" value="0.8572571873158744" />
-      <entry key="S30" value="0.9499564845500325" />
-      <entry key="S60" value="0.9746571112704367" />
-      <entry key="M2" value="0.9872472577201575" />
-      <entry key="M5" value="1.0049177392002164" />
-      <entry key="M10" value="2.0184084512262452" />
-      <entry key="M15" value="6.110961439344141" />
-      <entry key="M30" value="29.42740772395634" />
-      <entry key="H1" value="83.13509628340195" />
-      <entry key="H2" value="190.30599649133057" />
-      <entry key="H4" value="383.26637803267886" />
-      <entry key="D1" value="1646.784681258322" />
-      <entry key="W1" value="3288.2339883626237" />
+      <entry key="MS100" value="8.088738672392143E-29" />
+      <entry key="MS500" value="2.4075606801271745E-6" />
+      <entry key="S2" value="0.04095532059163552" />
+      <entry key="S5" value="0.34972447065220397" />
+      <entry key="S10" value="0.7984090133055015" />
+      <entry key="S30" value="1.456115441309083" />
+      <entry key="S60" value="1.7040695117127596" />
+      <entry key="M2" value="1.8454481894799206" />
+      <entry key="M5" value="1.9365159794250548" />
+      <entry key="M10" value="1.9679735788328263" />
+      <entry key="M15" value="1.9785853053956415" />
+      <entry key="M30" value="1.9892608125135436" />
+      <entry key="H1" value="2.00095475023144" />
+      <entry key="H2" value="3.6582203894182417" />
+      <entry key="H4" value="37.80398564133814" />
+      <entry key="D1" value="1111.2886263652515" />
+      <entry key="W1" value="3109.7748111639717" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
