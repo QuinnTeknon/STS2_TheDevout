@@ -1,8 +1,8 @@
 ﻿using BaseLib.Abstracts;
 using BaseLib.Utils.NodeFactories;
-using Devout.DevoutCode.Content.Cards.Shelved.MercifulGrasp;
-using Devout.DevoutCode.Content.Cards.Shelved.RighteousWrath;
 using Devout.DevoutCode.Content.Cards.Starters;
+using Devout.DevoutCode.Content.Cards.Starters.Shelved.MercifulGrasp;
+using Devout.DevoutCode.Content.Cards.Starters.Shelved.RighteousWrath;
 using Devout.DevoutCode.Content.Relics.Starters.Blood;
 using Devout.DevoutCode.Content.Relics.Starters.Eyes;
 using Devout.DevoutCode.System.Extensions;

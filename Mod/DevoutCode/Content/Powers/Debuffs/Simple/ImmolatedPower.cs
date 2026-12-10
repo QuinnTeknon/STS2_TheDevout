@@ -1,5 +1,4 @@
 using Devout.DevoutCode.System.Commands;
-using Devout.DevoutCode.System.Extensions;
 using Devout.DevoutCode.System.Resources.Data.Character;
 using Godot;
 using MegaCrit.Sts2.Core.Combat;
@@ -17,7 +16,7 @@ using MegaCrit.Sts2.Core.Nodes.Vfx;
 using MegaCrit.Sts2.Core.Platform;
 using MegaCrit.Sts2.Core.Runs;
 
-namespace Devout.DevoutCode.Content.Powers.Debuffs;
+namespace Devout.DevoutCode.Content.Powers.Debuffs.Simple;
 
 public class ImmolatedPower : DevoutPower {
     public override PowerType Type => PowerType.Debuff;

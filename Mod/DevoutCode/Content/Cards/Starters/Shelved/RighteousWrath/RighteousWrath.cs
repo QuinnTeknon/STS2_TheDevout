@@ -1,5 +1,5 @@
 using BaseLib.Abstracts;
-using Devout.DevoutCode.Content.Powers.Debuffs;
+using Devout.DevoutCode.Content.Powers.Debuffs.Simple;
 using Devout.DevoutCode.System.Components.DynamicVars;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
 
-namespace Devout.DevoutCode.Content.Cards.Shelved.RighteousWrath;
+namespace Devout.DevoutCode.Content.Cards.Starters.Shelved.RighteousWrath;
 
 public class RighteousWrath() : DevoutCard(0, CardType.Attack, CardRarity.Basic, TargetType.AllEnemies, (2, 0)), ITranscendenceCard {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(1, ValueProp.Move), new HitCountVar(2), new ImmolateVar(3)];

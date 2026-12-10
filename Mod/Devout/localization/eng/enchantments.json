@@ -1,0 +1,5 @@
+{
+  "DEVOUT-SOULFLAME.title": "Soulflame",
+  "DEVOUT-SOULFLAME.description": "This card gains [gold]Ethereal[/gold].\nReduce its cost by [blue]{Energy:diff()}[/blue], but lose [blue]{HpLoss:diff()}[/blue] HP when it is played.",
+  "DEVOUT-SOULFLAME.dialogue": ""
+}

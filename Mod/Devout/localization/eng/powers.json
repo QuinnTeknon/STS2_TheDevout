@@ -2,6 +2,8 @@
   "DEVOUT-FLAGELLANT_POWER.description": "On [gold]The Devout[/gold]'s turn, losing HP grants [gold]Penance[/gold], and gaining HP grants [gold]Piety[/gold].",
   "DEVOUT-FLAGELLANT_POWER.smartDescription": "On [gold]{OwnerName}[/gold]'s turn, losing HP grants [gold]Penance[/gold], and gaining HP grants [gold]Piety[/gold].",
   "DEVOUT-FLAGELLANT_POWER.title": "Flagellant",
+
+  "//": "# SIMPLE DEBUFFS #",
   
   "DEVOUT-LIFESTEAL_POWER.description": "If the creature dies this turn, you heal HP.",
   "DEVOUT-LIFESTEAL_POWER.smartDescription": "If the creature dies this turn, [gold]{Applier}[/gold] heals [blue]{Amount}[/blue] HP.",
@@ -13,5 +15,23 @@
 
   "DEVOUT-CHARMED_POWER.description": "Decrease attack damage the enemy deals to you this turn.",
   "DEVOUT-CHARMED_POWER.smartDescription": "Decrease attack damage this enemy deals to [gold]{Applier}[/gold] this turn.",
-  "DEVOUT-CHARMED_POWER.title": "Charmed"
+  "DEVOUT-CHARMED_POWER.title": "Charmed",
+
+  "//": "# SIMPLE POWERS #",
+
+  "DEVOUT-MARTYRDOM_POWER.description": "[gold]Charmed[/gold] enemies take an additional {Power:diff()}% damage from your attacks.",
+  "DEVOUT-MARTYRDOM_POWER.smartDescription": "[gold]Charmed[/gold] enemies take an additional [blue]{Amount}%[/blue] damage from your attacks.",
+  "DEVOUT-MARTYRDOM_POWER.title": "Martyrdom",
+
+  "DEVOUT-HEARTHLIGHT_POWER.description": "Whenever an [gold]Upgraded[/gold]\u2028card enters your [gold]Hand[/gold],\u2028heal {Power:diff()} HP gain {Power:diff()} [gold]Strength[/gold]\u2028this turn.",
+  "DEVOUT-HEARTHLIGHT_POWER.smartDescription": "Whenever an [gold]Upgraded[/gold] card enters your [gold]Hand[/gold], heal [gold]{Amount}[/gold] HP and gain [gold]{Amount}[/gold] [gold]Strength[/gold] this turn.",
+  "DEVOUT-HEARTHLIGHT_POWER.title": "Hearthlight",
+
+  "DEVOUT-TITANICUS_POWER.description": "[gold]Strength[/gold] affects your cards {Power:diff()} additional times.",
+  "DEVOUT-TITANICUS_POWER.smartDescription": "[gold]Strength[/gold] affects your cards [blue]{Amount}[/blue] additional times.",
+  "DEVOUT-TITANICUS_POWER.title": "Titanicus",
+
+  "DEVOUT-KINDER_DAYS_POWER.description": "At the start of each turn, play, and then [purple]Snuff[/purple], a random [purple]Soulflame[/purple] card from your [gold]Exhaust Pile[/gold].",
+  "DEVOUT-KINDER_DAYS_POWER.smartDescription": "At the start of each turn, play, and then [purple]Snuff[/purple], a random [purple]Soulflame[/purple] card from your [gold]Exhaust Pile[/gold].",
+  "DEVOUT-KINDER_DAYS_POWER.title": "Kinder Days"
 }

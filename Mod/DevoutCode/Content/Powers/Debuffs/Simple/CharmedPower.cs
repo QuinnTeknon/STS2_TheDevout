@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.Platform;
 using MegaCrit.Sts2.Core.Runs;
 using MegaCrit.Sts2.Core.ValueProps;
 
-namespace Devout.DevoutCode.Content.Powers.Debuffs;
+namespace Devout.DevoutCode.Content.Powers.Debuffs.Simple;
 
 public class CharmedPower : DevoutPower {
     public override PowerType Type => PowerType.Debuff;

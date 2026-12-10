@@ -1,12 +1,19 @@
 {
+  "//": "# BASIC STRIKES AND DEFENDS #",
+  
   "DEVOUT-STRIKE_DEVOUT.title": "Strike",
   "DEVOUT-STRIKE_DEVOUT.description": "Deal {Damage:diff()} damage.",
+  
   "DEVOUT-DEFEND_DEVOUT.title": "Defend",
   "DEVOUT-DEFEND_DEVOUT.description": "Gain {Block:diff()} [gold]Block[/gold].",
+  
   "DEVOUT-FLAY_DEVOUT.title": "Flay",
   "DEVOUT-FLAY_DEVOUT.description": "Deal {Damage:diff()} damage.\nLose {HpLoss:diff()} HP.",
+  
   "DEVOUT-PRAY_DEVOUT.title": "Pray",
   "DEVOUT-PRAY_DEVOUT.description": "Heal {Heal:diff()} HP.",
+
+  "//": "# UNIQUE STARTER CARDS #",
   
   "DEVOUT-LAST_RITES.title": "Last Rites",
   "DEVOUT-LAST_RITES.description": "Apply {Charmed:diff()} [gold]Charmed[/gold].\nApply {Lifesteal:diff()} [gold]Lifesteal[/gold].",
@@ -24,5 +31,50 @@
   "DEVOUT-RIGHTEOUS_WRATH.title": "Righteous Wrath",
   "DEVOUT-RIGHTEOUS_WRATH.description": "Deal {Damage:diff()} damage {IfUpgraded:show:{HitCount:choose(3):thrice|{HitCount:diff()} times}|{HitCount:choose(2):twice|{HitCount:diff()} times}} and apply {Immolated:diff()} [gold]Immolated[/gold] to ALL enemies.",
   "DEVOUT-DIES_IRAE.title": "Dies Irae",
-  "DEVOUT-DIES_IRAE.description": "Deal {Damage:diff()} damage {HitCount:diff()} times and apply {Immolated:diff()} [gold]Immolated[/gold] to ALL enemies."
+  "DEVOUT-DIES_IRAE.description": "Deal {Damage:diff()} damage {HitCount:diff()} times and apply {Immolated:diff()} [gold]Immolated[/gold] to ALL enemies.",
+
+  "//": "# SIMPLE COMMONS #",
+  
+  "DEVOUT-SACRAMENT.title": "Sacrament",
+  "DEVOUT-SACRAMENT.description": "Heal {Heal:diff()} HP{Repeat:choose(1):| {Repeat:choose(2):twice|{Repeat:choose(3):thrice|{Repeat:diff()} times}}}.\nDraw {Cards:diff()} card{Cards:plural:|s}.",
+  
+  "DEVOUT-WARDING_WORD.title": "Warding Word",
+  "DEVOUT-WARDING_WORD.description": "Deal {Damage:diff()} damage.\nApply {CharmedPower:diff()} [gold]Charmed[/gold].\nIf the enemy was already [gold]Charmed[/gold], play this again.",
+
+  "DEVOUT-INQUISITION.title": "Inquisition",
+  "DEVOUT-INQUISITION.description": "[gold]Immolate[/gold] {ImmolatedPower:diff()}.\nGain {StrengthPower:diff()} [gold]Strength[/gold] and add {Cards:diff()} {IfUpgraded:show:[purple]Soulflame[/purple] |}[gold]Burn{Cards:plural:|s}[/gold] to your [gold]Hand[/gold].",
+
+  "DEVOUT-RUMINATE.title": "Ruminate",
+  "DEVOUT-RUMINATE.description": "Put {Cards:diff()} card{Cards:plural:|s} from your [gold]Discard Pile[/gold] on top of your [gold]Draw Pile[/gold].\n[gold]Enchant[/gold] {Cards:plural:that card|those cards} with [purple]Soulflame[/purple].",
+  "DEVOUT-RUMINATE.selectionScreenPrompt": "Choose Cards to put on top of your Draw Pile",
+  
+  "//": "# SIMPLE UNCOMMONS #",
+
+  "DEVOUT-BULLSTOMP.title": "Bullstomp",
+  "DEVOUT-BULLSTOMP.description": "Deal {Damage:diff()} damage.\nAny overkill damage is dealt to ALL enemies.",
+  
+  "DEVOUT-STRENGTH_FROM_PAIN.title": "Strength From Pain",
+  "DEVOUT-STRENGTH_FROM_PAIN.description": "Gain X [gold]Strength[/gold]{Repeat:choose(1):| {Repeat:choose(2):twice|{Repeat:choose(3):thrice|{Repeat:diff()} times}}}.",
+
+  "DEVOUT-LITURGY.title": "Liturgy",
+  "DEVOUT-LITURGY.description": "Heal {Heal:diff()} HP.\nEnchant a card in your [gold]Draw Pile[/gold] with [purple]Soulflame[/purple].{IsActive:|\n[gold]Replays[/gold] {IfUpgraded:show:X + {Repeat:diff()}|X} times.}",
+
+  "DEVOUT-HYMN_OF_SANCTUARY.title": "Hymn of Sanctuary",
+  "DEVOUT-HYMN_OF_SANCTUARY.description": "Apply {CharmedPower:diff()} [gold]Charm[/gold] to ALL enemies.\nIf ANY enemy was already [gold]Charmed[/gold], play this again.",
+
+  "DEVOUT-FLAGELLANCE.title": "Flagellance",
+  "DEVOUT-FLAGELLANCE.description": "Lose {HpLoss:diff()} HP.\nDraw {Cards:diff()} cards.\n[gold]Enchant[/gold] {Cards:diff()} card{Cards:plural:|s} in your [gold]Hand[/gold] with [purple]Soulflame[/purple].",
+
+  "//": "# SIMPLE RARES #",
+
+  "DEVOUT-IDDRASIL.title": "Iddrasil",
+
+  "DEVOUT-THE_WORD.title": "The Word",
+  "DEVOUT-THE_WORD.description": "Gain {Heal:diff()} Max HP.",
+  
+  "DEVOUT-ECLIPSE.title": "Eclipse",
+  "DEVOUT-ECLIPSE.description": "Deal {Damage:diff()} damage to ALL enemies X times, where X is the highest value.\nIf both values of X are equal, add them together.",
+
+  "DEVOUT-LIMIT_BREAK.title": "Limit Break",
+  "DEVOUT-LIMIT_BREAK.description": "Double your [gold]Strength[/gold]."
 }
