@@ -11,10 +11,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b10718ac-31a6-47fe-8843-2b0fa7077969" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Devout/images/ui/rest_site/option_gaze.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Devout/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Devout/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/GazeRestSiteOption.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/GazeRestSiteOption.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Extensions/StringExtensions.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Extensions/StringExtensions.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Devout/localization/eng/powers.json" beforeDir="false" afterPath="$PROJECT_DIR$/Devout/localization/eng/powers.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/Inquisition.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/Inquisition.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/Bullstomp.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/Bullstomp.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/StrengthFromPain.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/StrengthFromPain.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/Shelved/MercifulGrasp/MercifulGrasp.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/Shelved/MercifulGrasp/MercifulGrasp.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Powers/Debuffs/Simple/CharmedPower.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Debuffs/Simple/CharmedPower.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Powers/Debuffs/Simple/ImmolatedPower.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Debuffs/Simple/ImmolatedPower.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Extensions/NodeExtensions.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Extensions/NodeExtensions.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -92,60 +97,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000001188614" />
-      <entry key="S2" value="1.0033018722075406" />
-      <entry key="S5" value="1.1017428981338044" />
-      <entry key="S10" value="1.3189716259070772" />
-      <entry key="S30" value="1.683256886139947" />
-      <entry key="S60" value="1.8265935434903584" />
-      <entry key="M2" value="1.9091718998574243" />
-      <entry key="M5" value="1.9626278046610728" />
-      <entry key="M10" value="1.9811359766419092" />
-      <entry key="M15" value="1.9873841101959924" />
-      <entry key="M30" value="1.9936721719156727" />
-      <entry key="H1" value="2.00191817433938" />
-      <entry key="H2" value="3.3231986968200427" />
-      <entry key="H4" value="30.182418960200284" />
-      <entry key="D1" value="853.911209193253" />
-      <entry key="W1" value="2406.4593437160675" />
+      <entry key="MS500" value="1.000136377937976" />
+      <entry key="S2" value="1.188810022167864" />
+      <entry key="S5" value="2.019750449231504" />
+      <entry key="S10" value="3.049347667775878" />
+      <entry key="S30" value="5.721524874388477" />
+      <entry key="S60" value="8.541170497304236" />
+      <entry key="M2" value="11.438022984509248" />
+      <entry key="M5" value="16.28089048555508" />
+      <entry key="M10" value="21.915022935716884" />
+      <entry key="M15" value="25.630203384676204" />
+      <entry key="M30" value="33.82374500199629" />
+      <entry key="H1" value="45.25792450006239" />
+      <entry key="H2" value="57.24496098681319" />
+      <entry key="H4" value="83.8617073273111" />
+      <entry key="D1" value="870.5815740505801" />
+      <entry key="W1" value="2457.2248908351594" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="2.7037760324680485E-265" />
-      <entry key="M2" value="1.4634264615882594E-132" />
-      <entry key="M5" value="8.774952997064532E-53" />
-      <entry key="M10" value="4.172137307060528E-26" />
-      <entry key="M15" value="3.475841892235226E-17" />
-      <entry key="M30" value="3.2408455846586783E-8" />
-      <entry key="H1" value="0.001246486375224456" />
-      <entry key="H2" value="0.3362772213193314" />
-      <entry key="H4" value="7.623751813145087" />
-      <entry key="D1" value="257.3871829793388" />
-      <entry key="W1" value="703.3195604850547" />
+      <entry key="S2" value="2.2009728487742453E-127" />
+      <entry key="S5" value="2.34779418879001E-51" />
+      <entry key="S10" value="7.141282474718263E-26" />
+      <entry key="S30" value="1.3649389519000016E-8" />
+      <entry key="S60" value="3.671333958169921E-4" />
+      <entry key="M2" value="0.06456596256450726" />
+      <entry key="M5" value="1.474603521245153" />
+      <entry key="M10" value="4.242398899907793" />
+      <entry key="M15" value="6.207867102091073" />
+      <entry key="M30" value="10.40775448142533" />
+      <entry key="H1" value="16.025035744340773" />
+      <entry key="H2" value="21.721757214073982" />
+      <entry key="H4" value="30.74113025063314" />
+      <entry key="D1" value="270.68518902215277" />
+      <entry key="W1" value="727.4649120798356" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="8.088738672392143E-29" />
-      <entry key="MS500" value="2.4075606801271745E-6" />
-      <entry key="S2" value="0.04095532059163552" />
-      <entry key="S5" value="0.34972447065220397" />
-      <entry key="S10" value="0.7984090133055015" />
-      <entry key="S30" value="1.456115441309083" />
-      <entry key="S60" value="1.7040695117127596" />
-      <entry key="M2" value="1.8454481894799206" />
-      <entry key="M5" value="1.9365159794250548" />
-      <entry key="M10" value="1.9679735788328263" />
-      <entry key="M15" value="1.9785853053956415" />
-      <entry key="M30" value="1.9892608125135436" />
-      <entry key="H1" value="2.00095475023144" />
-      <entry key="H2" value="3.6582203894182417" />
-      <entry key="H4" value="37.80398564133814" />
-      <entry key="D1" value="1111.2886263652515" />
-      <entry key="W1" value="3109.7748111639717" />
+      <entry key="MS100" value="0.9012504626108302" />
+      <entry key="MS500" value="0.9795543345031996" />
+      <entry key="S2" value="1.1827828847523694" />
+      <entry key="S5" value="2.0158260941897503" />
+      <entry key="S10" value="3.0464400749400173" />
+      <entry key="S30" value="5.719665986341894" />
+      <entry key="S60" value="8.540065571288059" />
+      <entry key="M2" value="11.500107342830646" />
+      <entry key="M5" value="17.740347870186323" />
+      <entry key="M10" value="26.135496007302432" />
+      <entry key="M15" value="31.81652056390096" />
+      <entry key="M30" value="44.21303818838469" />
+      <entry key="H1" value="61.26836996886108" />
+      <entry key="H2" value="78.95664928670386" />
+      <entry key="H4" value="114.59573998166857" />
+      <entry key="D1" value="1141.256535518407" />
+      <entry key="W1" value="3184.6855880771845" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{

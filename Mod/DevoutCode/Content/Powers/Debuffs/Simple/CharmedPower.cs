@@ -32,6 +32,6 @@ public class CharmedPower : DevoutPower {
 
     public override async Task AfterSideTurnEnd(PlayerChoiceContext context, CombatSide side, IEnumerable<Creature> participants) {
         if (side == Owner.Side)
-            await PowerCmd.Remove(this);
+            await PowerCmd.ModifyAmount(context, this, Amount / 2, null, null);
     }
 }

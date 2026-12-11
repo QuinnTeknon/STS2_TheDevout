@@ -1,5 +1,6 @@
 using BaseLib.Abstracts;
 using Devout.DevoutCode.Content.Powers.Debuffs.Simple;
+using Godot;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Commands.Builders;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -17,14 +18,16 @@ public class MercifulGrasp() : DevoutCard(2, CardType.Attack, CardRarity.Basic, 
     protected override IEnumerable<DynamicVar> CanonicalVars => [..MakeCalculatedDamage(12, (_, creature) => creature?.GetPowerAmount<ImmolatedPower>() ?? 0, 2), new HealVar(6)];
 
     public override async Task Play(PlayerChoiceContext context, CardPlay play) {
+        Vector2 origin = play.Target.GetCreatureNode().GetBottomOfHitbox();
         AttackCommand grasp = await DamageCmd.Attack(DynamicVars.CalculatedDamage.IntValue).FromCard(this, play).Targeting(play.Target)
                                              .WithHitVfxNode(t => NHeavyBluntVfx.Create(NCombatRoom.Instance.GetCreatureNode(t).GetBottomOfHitbox()))
                                              .Execute(context);
-        if (!grasp.Results.SelectMany(r => r).Any(r => r.WasTargetKilled))
-            return;
-        await Cmd.Wait(0.1f);
-        NCombatRoom.Instance?.CombatVfxContainer.AddChildSafely(NStarryImpactVfx.Create(NCombatRoom.Instance.GetCreatureNode(play.Target).GetBottomOfHitbox()));
-        await CreatureCmd.Heal(Owner.Creature, DynamicVars.Heal.BaseValue);
+        IEnumerable<DamageResult> results = grasp.Results.SelectMany(r => r);
+        if (results.Any(r => r.WasTargetKilled)) {
+            await Cmd.Wait(0.1f);
+            NCombatRoom.Instance?.CombatVfxContainer.AddChildSafely(NStarryImpactVfx.Create(origin));
+            await CreatureCmd.Heal(Owner.Creature, DynamicVars.Heal.BaseValue);
+        }
     }
 
     protected override void OnUpgrade() {

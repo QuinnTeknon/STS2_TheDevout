@@ -13,7 +13,7 @@ using MegaCrit.Sts2.Core.Models.Powers;
 
 namespace Devout.DevoutCode.Content.Cards.Rewards.Common;
 
-public class Inquisition() : DevoutCard(1, CardType.Skill, CardRarity.Common, TargetType.AnyEnemy, (2, 0)) {
+public class Inquisition() : DevoutCard(1, CardType.Skill, CardRarity.Common, TargetType.AnyEnemy, (0, 2)) {
     protected override IEnumerable<DynamicVar> CanonicalVars => [
         new PowerVar<ImmolatedPower>(4),
         new PowerVar<StrengthPower>(1),

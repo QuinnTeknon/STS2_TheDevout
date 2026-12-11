@@ -45,6 +45,6 @@ public class ImmolatedPower : DevoutPower {
 
     public override async Task AfterSideTurnEnd(PlayerChoiceContext context, CombatSide side, IEnumerable<Creature> participants) {
         if (side == Owner.Side)
-            await PowerCmd.TickDownDuration(this);
+            await PowerCmd.ModifyAmount(context, this, Amount / 2, null, null);
     }
 }

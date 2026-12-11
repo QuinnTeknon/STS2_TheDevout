@@ -8,13 +8,13 @@
   "DEVOUT-LIFESTEAL_POWER.description": "If the creature dies this turn, you heal HP.",
   "DEVOUT-LIFESTEAL_POWER.smartDescription": "If the creature dies this turn, [gold]{Applier}[/gold] heals [blue]{Amount}[/blue] HP.",
   "DEVOUT-LIFESTEAL_POWER.title": "Lifesteal",
-
-  "DEVOUT-IMMOLATED_POWER.description": "When you gain [gold]Penance[/gold], this creature loses HP, equal to the HP you lost plus its number of stacks.",
-  "DEVOUT-IMMOLATED_POWER.smartDescription": "When [gold]{Applier}[/gold] gains [gold]Penance[/gold], this creature loses [blue]{Amount}[/blue] HP, plus the HP [gold]{Applier}[/gold] lost.",
+  
+  "DEVOUT-IMMOLATED_POWER.description": "When you gain [gold]Penance[/gold], this creature loses HP, equal to the HP you lost plus its number of stacks. Each turn, [gold]Immolated[/gold] is halved.",
+  "DEVOUT-IMMOLATED_POWER.smartDescription": "When [gold]{Applier}[/gold] gains [gold]Penance[/gold], this creature loses [blue]{Amount}[/blue] HP, plus the HP [gold]{Applier}[/gold] lost. At the end of {OnPlayer:your|its} turn, halve the stacks of [gold]Immolation[/gold].",
   "DEVOUT-IMMOLATED_POWER.title": "Immolated",
 
-  "DEVOUT-CHARMED_POWER.description": "Decrease attack damage the enemy deals to you this turn.",
-  "DEVOUT-CHARMED_POWER.smartDescription": "Decrease attack damage this enemy deals to [gold]{Applier}[/gold] this turn.",
+  "DEVOUT-CHARMED_POWER.description": "Decrease attack damage the enemy deals to you this turn. Each turn, [gold]Charmed[/gold] is halved.",
+  "DEVOUT-CHARMED_POWER.smartDescription": "Decrease attack damage this enemy deals to [gold]{Applier}[/gold] this turn. At the end of {OnPlayer:your|its} turn, halve the stacks of [gold]Charmed[/gold].",
   "DEVOUT-CHARMED_POWER.title": "Charmed",
 
   "//": "# SIMPLE POWERS #",
