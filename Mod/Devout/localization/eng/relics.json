@@ -5,5 +5,9 @@
 
   "DEVOUT-MILK_OF_CREATION.description": "At the start of combat, gain [green]{RegenPower}[/green] [gold]Regen[/gold], and gain [gold]Flagellant[/gold].",
   "DEVOUT-MILK_OF_CREATION.flavor": "The milk that the Devout will never again nurse. A reminder of her regrets.",
-  "DEVOUT-MILK_OF_CREATION.title": "Milk of Creation"
+  "DEVOUT-MILK_OF_CREATION.title": "Milk of Creation",
+
+  "DEVOUT-EYE_OF_FIRE.description": "You can no longer [gold]Rest[/gold] at [gold]Rest Sites[/gold]. You can now gain [gold]Strength[/gold] at [gold]Rest Sites[/gold].",
+  "DEVOUT-EYE_OF_FIRE.flavor": "As the Devout stares into the flames, she draws upon her wells of strength.",
+  "DEVOUT-EYE_OF_FIRE.title": "Eye of Fire"
 }

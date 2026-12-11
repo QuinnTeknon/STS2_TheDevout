@@ -12,12 +12,14 @@
   <component name="ChangeListManager">
     <list default="true" id="b10718ac-31a6-47fe-8843-2b0fa7077969" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Devout/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Devout/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Devout/images/charui/big_energy.png" beforeDir="false" afterPath="$PROJECT_DIR$/Devout/images/charui/big_energy.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Devout/localization/eng/unusability.json" beforeDir="false" afterPath="$PROJECT_DIR$/Devout/localization/eng/unplayability.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/BlankCard.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/BlankCard.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/DevoutCard.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/DevoutCard.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Resources/Data/Card/NResourceCost.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/Data/Card/NResourceCost.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Resources/UnplayabilityPatch.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Resources/UnplayabilityPatch.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Devout/localization/eng/powers.json" beforeDir="false" afterPath="$PROJECT_DIR$/Devout/localization/eng/powers.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/Inquisition.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/Inquisition.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/Bullstomp.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/Bullstomp.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/StrengthFromPain.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/StrengthFromPain.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/Shelved/MercifulGrasp/MercifulGrasp.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/Shelved/MercifulGrasp/MercifulGrasp.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Powers/Debuffs/Simple/CharmedPower.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Debuffs/Simple/CharmedPower.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/Content/Powers/Debuffs/Simple/ImmolatedPower.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/Content/Powers/Debuffs/Simple/ImmolatedPower.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevoutCode/System/Extensions/NodeExtensions.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DevoutCode/System/Extensions/NodeExtensions.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,15 +42,44 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/101ed96aa88b482f9ea59b8f1ad4f4fea27600/d3/c21c4cee/BowlbugRock.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/7ce634a3c0c1420d85bc41654c115d07117600/fc/49eba5b9/CustomResourceCost`1.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/18/fc7d3e1e/NFireBurstVfx.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/28/18f0d87c/Stomp.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/2d/f61b8eae/Conflagration.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/31/fcf0708f/Claw.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/46/22727168/Bash.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/4a/e679ad20/KnockoutBlow.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/50/a1bb0101/DynamicVarSet.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/51/a3cd8504/AstralPulse.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/53/a8e0928d/VulnerablePower.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/58/c5e6fede/Bully.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/73/93bf5558/CardModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/9e/b5d0c545/UnplayableReason.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/b1/84cecd82/UnplayableReasonExtensions.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/ca/fe6201de/CombatManager.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b9a86e8e8c76432a96d50dffe3116d6ea34200/d1/d26d70a2/Girya.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/DevoutCard.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/Inquisition.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/Ruminate.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/Sacrament.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Common/WardingWord.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Rare/Eclipse.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Rare/KinderDays.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Rare/LimitBreak.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Rare/TheWord.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/Bullstomp.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/HymnOfSanctuary.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/Liturgy.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Rewards/Uncommon/Martyrdom.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Cards/Starters/PrayDevout.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Enchantments/DevoutEnchantment.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Powers/Buffs/Complex/KinderDaysPower.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Powers/Buffs/Simple/MartyrdomPower.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Powers/Flagellance/LifestealPower.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/MilkOfCreation.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/Eyes/EyeOfFire.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/Content/Relics/Starters/GazeRestSiteOption.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/System/Components/DynamicVars/LifestealVar.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/System/Extensions/Enumerations/UnplayabilityExtensions.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/DevoutCode/System/Resources/Card/NResourceCost.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/DevoutCode/System/Extensions/TypeExtensions.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/System/Resources/CostModifierPatch.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/System/Resources/Flagellance/PietyCost.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/DevoutCode/System/Resources/NCardPatch.cs" root0="FORCE_HIGHLIGHTING" />
@@ -65,61 +96,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2186857556971127E-65" />
-      <entry key="MS500" value="1.0403473062614549E-13" />
-      <entry key="S2" value="5.679297077870363E-4" />
-      <entry key="S5" value="0.05031735885382658" />
-      <entry key="S10" value="0.22433171000505583" />
-      <entry key="S30" value="0.6330128956905814" />
-      <entry key="S60" value="0.9436592432026893" />
-      <entry key="M2" value="1.5599096393158443" />
-      <entry key="M5" value="7.96995642316748" />
-      <entry key="M10" value="24.49504186869972" />
-      <entry key="M15" value="38.916437255106416" />
-      <entry key="M30" value="69.01795334333858" />
-      <entry key="H1" value="111.50372866554936" />
-      <entry key="H2" value="190.96655357215118" />
-      <entry key="H4" value="313.48782590734197" />
-      <entry key="D1" value="922.1538291148682" />
-      <entry key="W1" value="1726.1943317905811" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000136377937976" />
+      <entry key="S2" value="1.188810022167864" />
+      <entry key="S5" value="2.019750449231504" />
+      <entry key="S10" value="3.049347667775878" />
+      <entry key="S30" value="5.721524874388477" />
+      <entry key="S60" value="8.541170497304236" />
+      <entry key="M2" value="11.438022984509248" />
+      <entry key="M5" value="16.28089048555508" />
+      <entry key="M10" value="21.915022935716884" />
+      <entry key="M15" value="25.630203384676204" />
+      <entry key="M30" value="33.82374500199629" />
+      <entry key="H1" value="45.25792450006239" />
+      <entry key="H2" value="57.24496098681319" />
+      <entry key="H4" value="83.8617073273111" />
+      <entry key="D1" value="870.5815740505801" />
+      <entry key="W1" value="2457.2248908351594" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000000013635364" />
-      <entry key="MS500" value="1.0178085985360845" />
-      <entry key="S2" value="1.6574934080982682" />
-      <entry key="S5" value="2.8138346528823446" />
-      <entry key="S10" value="3.8177292224142256" />
-      <entry key="S30" value="5.046181866182933" />
-      <entry key="S60" value="5.488040123876828" />
-      <entry key="M2" value="5.899675968714002" />
-      <entry key="M5" value="8.786144859960299" />
-      <entry key="M10" value="15.081861143247433" />
-      <entry key="M15" value="19.855461376247355" />
-      <entry key="M30" value="28.552310414638853" />
-      <entry key="H1" value="41.93083201370906" />
-      <entry key="H2" value="71.30238130967749" />
-      <entry key="H4" value="116.11645083823977" />
-      <entry key="D1" value="288.5846375038918" />
-      <entry key="W1" value="497.1622628301688" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="2.2009728487742453E-127" />
+      <entry key="S5" value="2.34779418879001E-51" />
+      <entry key="S10" value="7.141282474718263E-26" />
+      <entry key="S30" value="1.3649389519000016E-8" />
+      <entry key="S60" value="3.671333958169921E-4" />
+      <entry key="M2" value="0.06456596256450726" />
+      <entry key="M5" value="1.474603521245153" />
+      <entry key="M10" value="4.242398899907793" />
+      <entry key="M15" value="6.207867102091073" />
+      <entry key="M30" value="10.40775448142533" />
+      <entry key="H1" value="16.025035744340773" />
+      <entry key="H2" value="21.721757214073982" />
+      <entry key="H4" value="30.74113025063314" />
+      <entry key="D1" value="270.68518902215277" />
+      <entry key="W1" value="727.4649120798356" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="6.119851676000862E-7" />
-      <entry key="MS500" value="0.05893394914408903" />
-      <entry key="S2" value="0.8473175022164188" />
-      <entry key="S5" value="2.2068544884116057" />
-      <entry key="S10" value="3.570766631642499" />
-      <entry key="S30" value="5.465418354274445" />
-      <entry key="S60" value="6.313875871322254" />
-      <entry key="M2" value="7.394202363905346" />
-      <entry key="M5" value="16.702117311830346" />
-      <entry key="M10" value="39.51484871588557" />
-      <entry key="M15" value="58.71146378957616" />
-      <entry key="M30" value="97.52156588022015" />
-      <entry key="H1" value="153.39664503419957" />
-      <entry key="H2" value="262.23615056616023" />
-      <entry key="H4" value="429.5771965011246" />
-      <entry key="D1" value="1210.7258986581764" />
-      <entry key="W1" value="2223.353363467125" />
+      <entry key="MS100" value="0.9012504626108302" />
+      <entry key="MS500" value="0.9795543345031996" />
+      <entry key="S2" value="1.1827828847523694" />
+      <entry key="S5" value="2.0158260941897503" />
+      <entry key="S10" value="3.0464400749400173" />
+      <entry key="S30" value="5.719665986341894" />
+      <entry key="S60" value="8.540065571288059" />
+      <entry key="M2" value="11.500107342830646" />
+      <entry key="M5" value="17.740347870186323" />
+      <entry key="M10" value="26.135496007302432" />
+      <entry key="M15" value="31.81652056390096" />
+      <entry key="M30" value="44.21303818838469" />
+      <entry key="H1" value="61.26836996886108" />
+      <entry key="H2" value="78.95664928670386" />
+      <entry key="H4" value="114.59573998166857" />
+      <entry key="D1" value="1141.256535518407" />
+      <entry key="W1" value="3184.6855880771845" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -131,27 +162,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    ".NET Executable.Editor.executor": "Run",
-    ".NET Executable.Play Mod.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Publish to folder.Build Mod.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "git-widget-placeholder": "flagellance",
-    "last_opened_file_path": "/home/quinn-teknon/Documents/Game Design/Card Games/Slay the Spire/modding/Context/Megadot/MegaDot_v4.5.1-stable_mono_linux.x86_64",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;.NET Executable.Editor.executor&quot;: &quot;Run&quot;,
+    &quot;.NET Executable.Play Mod.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Publish to folder.Build Mod.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;baseKit.testRewards&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/quinn-teknon/Documents/Game Design/Card Games/Slay the Spire/modding/Context/Megadot/MegaDot_v4.5.1-stable_mono_linux.x86_64&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected=".NET Executable.Play Mod">
     <configuration name="Build Mod" type="DotNetFolderPublish" factoryName="Publish to folder">
       <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$USER_HOME$/.steam/steam/steamapps/common/Slay the Spire 2/mods/Devout" target_framework="net9.0" uuid_high="4499191208221033042" uuid_low="-7249082186096457167">
@@ -173,7 +204,7 @@
       <option name="json" value="{&#10;  // Launch: &quot;Launch a new instance of the game&quot;,&#10;  // Attach: &quot;Attach to an already running game, which was started from the Godot Editor&quot;&#10;  &quot;request&quot; : &quot;Launch&quot;,&#10;  &quot;debugServer&quot; : 6006, // port should match the Debug Adapter port in the Godot Editor project settings.&#10;  &quot;scene&quot; : &quot;main&quot;, // main, current, res://path/to/file.tscn&#10;  &#10;  // &quot;playArgs&quot; : [ &quot;--editor&quot; ], // debugging a tool script&#10;  // &quot;playArgs&quot;: [&quot;--debug-collisions&quot;,&quot;--debug-navigation&quot;], // different options&#10;  &#10;  // one click deploy and debug via Godot Editor:&#10;  // &quot;platform&quot;: &quot;Android&quot;, // including Android, iOS, Web and W4 consoles&#10;  // &quot;device&quot;: &quot;0&quot;, // index of the device of a &quot;platform&quot; type&#10;}" />
       <method v="2" />
     </configuration>
-    <configuration name="Player (Current Scene)" type="GodotCurrentScene" factoryName="Godot Current Scene" launchSource="FROM_GODOT_EDITOR">
+    <configuration name="Player (Current Scene)" type="GodotCurrentScene" factoryName="Godot Current Scene">
       <option name="EXE_PATH" value="$PROJECT_DIR$/../../Context/Megadot/MegaDot_v4.5.1-stable_mono_linux.x86_64" />
       <option name="PROGRAM_PARAMETERS" value="" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />

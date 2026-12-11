@@ -17,12 +17,12 @@ public partial class NResourceCost : NResourceUI<SpireResourceCost> {
 	public new SpireResourceCost? Resource => Entity?.Model is BlankCard card ? card.GetResource(Title) : null;
 	
 	protected override int Amount => Resource?.Get() ?? 0;
-	public override bool Active => Entity?.Model is BlankCard && (Resource != null && Resource.Canonical != 0);
+	public override bool Active => Entity?.Model is BlankCard && Resource != null && (Resource.Canonical != 0 || Resource.CostsX);
 	public override CharacterModel? Character => Entity?.Model?.Owner.Character ?? null;
 
 	protected override float _lerpTime => 0;
 
-	protected override string Text => Amount.ToString();
+	protected override string Text => (Resource?.CostsX ?? false) ? "X" : Amount.ToString();
 	
 	protected override Color GetTextColour() => GetCostColour() switch {
 		CardCostColor.Unmodified => base.GetTextColour(), 
@@ -40,7 +40,7 @@ public partial class NResourceCost : NResourceUI<SpireResourceCost> {
 	protected CardCostColor GetCostColour() {
 		CardCostColor colour = CardCostColor.Unmodified;
 		SpireResourceCost? res = Resource;
-		if (res != null && Entity?.Model.Pile.Type == PileType.Hand) {
+		if (res != null && (Entity?.Model?.Pile?.Type ?? PileType.None) == PileType.Hand) {
 			switch (res.Usable(out UnplayableReason reason)) {
 				case true:
 					switch (Math.Sign(res.Get() - res.Canonical)) {

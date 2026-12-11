@@ -1,13 +1,14 @@
 ﻿using BaseLib.Abstracts;
 using BaseLib.Utils.NodeFactories;
 using Devout.DevoutCode.Content.Cards.Starters;
-using Devout.DevoutCode.Content.Relics.Starters;
+using Devout.DevoutCode.Content.Cards.Starters.Shelved.MercifulGrasp;
+using Devout.DevoutCode.Content.Cards.Starters.Shelved.RighteousWrath;
+using Devout.DevoutCode.Content.Relics.Starters.Blood;
+using Devout.DevoutCode.Content.Relics.Starters.Eyes;
 using Devout.DevoutCode.System.Extensions;
 using Godot;
 using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Models;
-using MegaCrit.Sts2.Core.Models.Cards;
-using MegaCrit.Sts2.Core.Models.Relics;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
 
 namespace Devout.DevoutCode.Content.Character;
@@ -28,20 +29,21 @@ public class Devout : PlaceholderCharacterModel {
     public override Color RemoteTargetingLineOutline => new("BFB839");
 
     public override IEnumerable<CardModel> StartingDeck => [
-        ModelDb.Card<StrikeDevout>(),
-        ModelDb.Card<StrikeDevout>(),
-        ModelDb.Card<StrikeDevout>(),
-        ModelDb.Card<StrikeDevout>(),
+        ModelDb.Card<FlayDevout>(),
+        ModelDb.Card<FlayDevout>(),
+        ModelDb.Card<FlayDevout>(),
+        ModelDb.Card<FlayDevout>(),
         ModelDb.Card<PrayDevout>(),
         ModelDb.Card<PrayDevout>(),
         ModelDb.Card<PrayDevout>(),
         ModelDb.Card<PrayDevout>(),
-        ModelDb.Card<DarkWrath>(),
-        ModelDb.Card<LastRites>(),
+        ModelDb.Card<RighteousWrath>(),
+        ModelDb.Card<MercifulGrasp>()
     ];
 
     public override IReadOnlyList<RelicModel> StartingRelics => [
-        ModelDb.Relic<BloodOfTheGods>()
+        ModelDb.Relic<BloodOfTheGods>(),
+        ModelDb.Relic<EyeOfFire>()
     ];
 
     public override CardPoolModel CardPool => ModelDb.CardPool<DevoutCardPool>();

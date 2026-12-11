@@ -18,4 +18,7 @@ public abstract class DevoutCard : BlankCard {
         resources = resources.Append(new PietyCost(this, flagellant.piety))
                              .Append(new PenanceCost(this, flagellant.penance));
     }
+
+    public PietyCost? Piety => (PietyCost?) GetResource("piety");
+    public PenanceCost? Penance => (PenanceCost?) GetResource("penance");
 }

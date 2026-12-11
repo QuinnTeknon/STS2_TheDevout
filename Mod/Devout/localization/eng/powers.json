@@ -3,7 +3,35 @@
   "DEVOUT-FLAGELLANT_POWER.smartDescription": "On [gold]{OwnerName}[/gold]'s turn, losing HP grants [gold]Penance[/gold], and gaining HP grants [gold]Piety[/gold].",
   "DEVOUT-FLAGELLANT_POWER.title": "Flagellant",
 
-  "DEVOUT-LIFESTEAL_POWER.description": "Heal from another's pain, without increasing your [gold]Piety[/gold].",
-  "DEVOUT-LIFESTEAL_POWER.smartDescription": "Heal from another's pain, without increasing your [gold]Piety[/gold].",
-  "DEVOUT-LIFESTEAL_POWER.title": "Lifesteal"
+  "//": "# SIMPLE DEBUFFS #",
+  
+  "DEVOUT-LIFESTEAL_POWER.description": "If the creature dies this turn, you heal HP.",
+  "DEVOUT-LIFESTEAL_POWER.smartDescription": "If the creature dies this turn, [gold]{Applier}[/gold] heals [blue]{Amount}[/blue] HP.",
+  "DEVOUT-LIFESTEAL_POWER.title": "Lifesteal",
+  
+  "DEVOUT-IMMOLATED_POWER.description": "When you gain [gold]Penance[/gold], this creature loses HP, equal to the HP you lost plus its number of stacks. Each turn, [gold]Immolated[/gold] is halved.",
+  "DEVOUT-IMMOLATED_POWER.smartDescription": "When [gold]{Applier}[/gold] gains [gold]Penance[/gold], this creature loses [blue]{Amount}[/blue] HP, plus the HP [gold]{Applier}[/gold] lost. At the end of {OnPlayer:your|its} turn, halve the stacks of [gold]Immolation[/gold].",
+  "DEVOUT-IMMOLATED_POWER.title": "Immolated",
+
+  "DEVOUT-CHARMED_POWER.description": "Decrease attack damage the enemy deals to you this turn. Each turn, [gold]Charmed[/gold] is halved.",
+  "DEVOUT-CHARMED_POWER.smartDescription": "Decrease attack damage this enemy deals to [gold]{Applier}[/gold] this turn. At the end of {OnPlayer:your|its} turn, halve the stacks of [gold]Charmed[/gold].",
+  "DEVOUT-CHARMED_POWER.title": "Charmed",
+
+  "//": "# SIMPLE POWERS #",
+
+  "DEVOUT-MARTYRDOM_POWER.description": "[gold]Charmed[/gold] enemies take an additional {Power:diff()}% damage from your attacks.",
+  "DEVOUT-MARTYRDOM_POWER.smartDescription": "[gold]Charmed[/gold] enemies take an additional [blue]{Amount}%[/blue] damage from your attacks.",
+  "DEVOUT-MARTYRDOM_POWER.title": "Martyrdom",
+
+  "DEVOUT-HEARTHLIGHT_POWER.description": "Whenever an [gold]Upgraded[/gold]\u2028card enters your [gold]Hand[/gold],\u2028heal {Power:diff()} HP gain {Power:diff()} [gold]Strength[/gold]\u2028this turn.",
+  "DEVOUT-HEARTHLIGHT_POWER.smartDescription": "Whenever an [gold]Upgraded[/gold] card enters your [gold]Hand[/gold], heal [gold]{Amount}[/gold] HP and gain [gold]{Amount}[/gold] [gold]Strength[/gold] this turn.",
+  "DEVOUT-HEARTHLIGHT_POWER.title": "Hearthlight",
+
+  "DEVOUT-TITANICUS_POWER.description": "[gold]Strength[/gold] affects your cards {Power:diff()} additional times.",
+  "DEVOUT-TITANICUS_POWER.smartDescription": "[gold]Strength[/gold] affects your cards [blue]{Amount}[/blue] additional times.",
+  "DEVOUT-TITANICUS_POWER.title": "Titanicus",
+
+  "DEVOUT-KINDER_DAYS_POWER.description": "At the start of each turn, play, and then [purple]Snuff[/purple], a random [purple]Soulflame[/purple] card from your [gold]Exhaust Pile[/gold].",
+  "DEVOUT-KINDER_DAYS_POWER.smartDescription": "At the start of each turn, play, and then [purple]Snuff[/purple], a random [purple]Soulflame[/purple] card from your [gold]Exhaust Pile[/gold].",
+  "DEVOUT-KINDER_DAYS_POWER.title": "Kinder Days"
 }
