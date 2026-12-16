@@ -21,7 +21,7 @@ public class Soulflame : DevoutEnchantment {
 
     public override async Task OnPlay(PlayerChoiceContext context, CardPlay? play) => await Scorch(context, play);
     public override async Task AfterCardChangedPiles(CardModel card, PileType oldPileType, AbstractModel? clonedBy) {
-        if (card == Card && Card.HasTurnEndInHandEffect)
+        if (card == Card && Card.HasTurnEndInHandEffect && oldPileType == PileType.Play)
             await Scorch(new ThrowingPlayerChoiceContext(), null);
     }
 
