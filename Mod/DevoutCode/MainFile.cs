@@ -1,4 +1,5 @@
 using BaseLib.Utils;
+using Devout.DevoutCode.System.Relocalisation;
 using Godot;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Modding;
@@ -17,6 +18,7 @@ public partial class MainFile : Node {
         //Godot.Bridge.ScriptManagerBridge.LookupScriptsInAssembly(Assembly.GetExecutingAssembly());
         
         CustomLocTableManager.Register("unplayability");
+        LocAliasManager.GetAllFilesRecursive($"res://{ModId}/localization/eng/replacements").Select(f => "replacements/" + f.Split("/").Last().Split(".").First()).Do(CustomLocTableManager.Register);
         
         Harmony harmony = new(ModId);
         harmony.PatchAll();
