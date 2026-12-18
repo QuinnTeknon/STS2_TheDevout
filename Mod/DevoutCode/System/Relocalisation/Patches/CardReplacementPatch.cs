@@ -2,6 +2,7 @@ using Devout.DevoutCode.System.Commands;
 using Devout.DevoutCode.System.Extensions;
 using Godot;
 using HarmonyLib;
+using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization;
@@ -148,20 +149,6 @@ public class CardReplacementPatch {
     }
 
     public static class Mechanics {
-        // [HarmonyPatch(typeof(AbstractModel), nameof(AbstractModel.TryModifyCardBeingAddedToDeck), [typeof(CardModel), typeof(CardModel)], [ArgumentType.Normal, ArgumentType.Out])]
-        // public class AddedToDeck {
-        //     public static void Postfix(AbstractModel __instance, CardModel card, ref CardModel? newCard) {
-        //         if (__instance is EventModel { IsMutable: true, Owner.Character: Content.Character.Devout } model) {
-        //             LocString? key = __instance.GetType().GetLocString<CardModel>(TypeExtensions.Lookalike, false, model.Owner.Character);
-        //             CardModel? lookalike = key != null ? ModelDb.AllCards.Where(c => c.Id.Entry == key?.GetRawText()).FirstOrDefault() : null;
-        //             key ??= __instance.GetType().GetLocString<CardModel>(TypeExtensions.Title, false, model.Owner.Character);
-        //             if (lookalike == null)
-        //                 return;
-        //             card = GeneralCmd.TransformTo(lookalike, card).Result.Value.cardAdded;
-        //             newCard = card;
-        //         }
-        //     }
-        // }
         [HarmonyPatch(typeof(AbstractModel), nameof(AbstractModel.AfterCardChangedPiles), typeof(CardModel), typeof(PileType), typeof(AbstractModel))]
         public class AfterCardChangedPiles {
             public static async void Postfix(AbstractModel __instance) {
@@ -171,7 +158,9 @@ public class CardReplacementPatch {
                     key ??= __instance.GetType().GetLocString<CardModel>(TypeExtensions.Title, false, card.Owner.Character);
                     if (key == null)
                         return;
-                    await GeneralCmd.TransformTo(lookalike.ToMutable(), card);
+                    CardPileAddResult? result = await GeneralCmd.TransformTo(lookalike.ToMutable(), card);
+                    if (lookalike.CombatState == null)
+                        CardCmd.PreviewCardPileAdd(result.Value);
                 }
             }
         }
