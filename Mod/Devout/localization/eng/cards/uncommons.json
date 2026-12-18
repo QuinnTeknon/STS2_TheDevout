@@ -1,0 +1,18 @@
+{
+  "//": "# SIMPLE CARDS #",
+
+  "DEVOUT-BULLSTOMP.title": "Bullstomp",
+  "DEVOUT-BULLSTOMP.description": "Deal {Damage:diff()} damage.\nAny overkill damage is dealt to ALL enemies.",
+
+  "DEVOUT-STRENGTH_FROM_PAIN.title": "Strength From Pain",
+  "DEVOUT-STRENGTH_FROM_PAIN.description": "Gain X [gold]Strength[/gold]{Repeat:choose(1):| {Repeat:choose(2):twice|{Repeat:choose(3):thrice|{Repeat:diff()} times}}}.",
+
+  "DEVOUT-LITURGY.title": "Liturgy",
+  "DEVOUT-LITURGY.description": "Heal {Heal:diff()} HP.\nEnchant a card in your [gold]Draw Pile[/gold] with [purple]Soulflame[/purple].{IsActive:|\n[gold]Replays[/gold] {IfUpgraded:show:X + {Repeat:diff()}|X} times.}",
+
+  "DEVOUT-HYMN_OF_SANCTUARY.title": "Hymn of Sanctuary",
+  "DEVOUT-HYMN_OF_SANCTUARY.description": "Apply {CharmedPower:diff()} [gold]Charm[/gold] to ALL enemies.\nIf ANY enemy was already [gold]Charmed[/gold], play this again.",
+
+  "DEVOUT-FLAGELLANCE.title": "Flagellance",
+  "DEVOUT-FLAGELLANCE.description": "Lose {HpLoss:diff()} HP.\nDraw {Cards:diff()} cards.\n[gold]Enchant[/gold] {Cards:diff()} card{Cards:plural:|s} in your [gold]Hand[/gold] with [purple]Soulflame[/purple]."
+}

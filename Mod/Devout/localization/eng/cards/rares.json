@@ -1,0 +1,14 @@
+{
+  "//": "# SIMPLE CARDS #",
+
+  "DEVOUT-IDDRASIL.title": "Iddrasil",
+
+  "DEVOUT-THE_WORD.title": "The Word",
+  "DEVOUT-THE_WORD.description": "Gain {Heal:diff()} Max HP.",
+
+  "DEVOUT-ECLIPSE.title": "Eclipse",
+  "DEVOUT-ECLIPSE.description": "Deal {Damage:diff()} damage to ALL enemies X times, where X is the highest value.\nIf both values of X are equal, add them together.",
+
+  "DEVOUT-LIMIT_BREAK.title": "Limit Break",
+  "DEVOUT-LIMIT_BREAK.description": "Double your [gold]Strength[/gold]."
+}

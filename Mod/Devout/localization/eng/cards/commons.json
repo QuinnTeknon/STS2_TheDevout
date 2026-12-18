@@ -1,0 +1,16 @@
+{
+  "//": "# SIMPLE CARDS #",
+
+  "DEVOUT-SACRAMENT.title": "Sacrament",
+  "DEVOUT-SACRAMENT.description": "Heal {Heal:diff()} HP{Repeat:choose(1):| {Repeat:choose(2):twice|{Repeat:choose(3):thrice|{Repeat:diff()} times}}}.\nDraw {Cards:diff()} card{Cards:plural:|s}.",
+
+  "DEVOUT-WARDING_WORD.title": "Warding Word",
+  "DEVOUT-WARDING_WORD.description": "Deal {Damage:diff()} damage.\nApply {CharmedPower:diff()} [gold]Charmed[/gold].\nIf the enemy was already [gold]Charmed[/gold], play this again.",
+
+  "DEVOUT-INQUISITION.title": "Inquisition",
+  "DEVOUT-INQUISITION.description": "[gold]Immolate[/gold] {ImmolatedPower:diff()}.\nGain {StrengthPower:diff()} [gold]Strength[/gold] and add {Cards:diff()} {IfUpgraded:show:[purple]Soulflame[/purple] |}[gold]Burn{Cards:plural:|s}[/gold] to your [gold]Hand[/gold].",
+
+  "DEVOUT-RUMINATE.title": "Ruminate",
+  "DEVOUT-RUMINATE.description": "Put {Cards:diff()} card{Cards:plural:|s} from your [gold]Discard Pile[/gold] on top of your [gold]Draw Pile[/gold].\n[gold]Enchant[/gold] {Cards:plural:that card|those cards} with [purple]Soulflame[/purple].",
+  "DEVOUT-RUMINATE.selectionScreenPrompt": "Choose Cards to put on top of your Draw Pile"
+}

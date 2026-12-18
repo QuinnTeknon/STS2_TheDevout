@@ -1,3 +1,11 @@
 [
-  
+  {
+    "BasePath": "cards",
+    "AliasPaths": [
+      "cards/basics",
+      "cards/commons",
+      "cards/uncommons",
+      "cards/rares"
+    ]
+  }
 ]

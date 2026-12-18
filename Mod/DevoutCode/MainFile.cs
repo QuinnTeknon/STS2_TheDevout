@@ -19,6 +19,7 @@ public partial class MainFile : Node {
         
         CustomLocTableManager.Register("unplayability");
         LocAliasManager.GetAllFilesRecursive($"res://{ModId}/localization/eng/replacements").Select(f => "replacements/" + f.Split("/").Last().Split(".").First()).Do(CustomLocTableManager.Register);
+        LocAliasManager.LoadJson(ModId);
         
         Harmony harmony = new(ModId);
         harmony.PatchAll();

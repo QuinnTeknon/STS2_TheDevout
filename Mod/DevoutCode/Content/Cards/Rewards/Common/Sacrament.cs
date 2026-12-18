@@ -5,7 +5,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace Devout.DevoutCode.Content.Cards.Rewards.Common;
 
-public class Sacrament() : DevoutCard(1, CardType.Attack, CardRarity.Common, TargetType.Self) {
+public class Sacrament() : DevoutCard(1, CardType.Skill, CardRarity.Common, TargetType.Self) {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new HealVar(4), new RepeatVar(2), new CardsVar(1)];
     protected override HashSet<CardTag> CanonicalTags => [CardTag.Defend];
 

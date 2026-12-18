@@ -70,11 +70,15 @@ public class GeneralCmd {
         return (creature.GetPowerAmount<T1>() + creature.GetPowerAmount<T2>()) / divisor;
     }
 
-    public static async Task<CardPileAddResult?> TransformTo<T>(CardModel from) where T : CardModel {
+    public static async Task<CardPileAddResult?> TransformTo<T>(CardModel from) where T : CardModel => await TransformTo(ModelDb.Card<T>(), from);
+    public static async Task<CardPileAddResult?> TransformTo(CardModel to, CardModel from) {
+        if (from.CombatState != null)
+            from.CombatState?.AddCard(to, from.Owner);
+        else
+            from.RunState?.AddCard(to, from.Owner);
         EnchantmentModel? enchantment = from.Enchantment;
         AfflictionModel? affliction = from.Affliction;
-        CardPileAddResult? result = await CardCmd.TransformTo<T>(from, CardPreviewStyle.None);
-        CardModel? to = result?.cardAdded;
+        CardPileAddResult? result = await CardCmd.Transform(from, to, CardPreviewStyle.None);
         if (to != null) {
             if (enchantment != null)
                 await EnchantCmd.Enchant(enchantment, to, enchantment.Amount);
